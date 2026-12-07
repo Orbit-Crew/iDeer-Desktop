@@ -1,0 +1,247 @@
+{
+  "startedAt": "2026-11-09T08:11:43.247Z",
+  "status": "incomplete",
+  "host": {
+    "platform": "win32",
+    "architecture": "x64",
+    "release": "10.0.26300",
+    "version": "Windows 11 Pro",
+    "driverNode": "v22.14.0"
+  },
+  "desktopCandidate": "82d336eae531067ba8daea0c936bfd17c67cc5dd",
+  "desktopCandidateMeaning": "candidate worktree HEAD; the tested tree is bound by installerSHA256/appASARSHA256/runtimeLockSHA256 below",
+  "serverCandidate": "f77261ce86a8efb87b49b1c5687230b36a85e876",
+  "serverSourceSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+  "serverCandidateMeaning": "base commit; actual tested Python tree bound by serverSourceSHA256",
+  "installerSHA256": "326d2f7ed2be260a814c0b8d60c9b172e8e2a189c4c971a0b995137bae84f53d",
+  "appASARSHA256": "11fc8b42206864dc86aaadc047f04ffc875578264513e58a25ca73ba8f4bc873",
+  "driverSHA256": "8bbd083413b94cf756768fa123e318de105eb58537a620f7845b7429bd598b80",
+  "fixtureSHA256": "64cf4e9aa3dfe89e22262e5802ae1afe4373240da75a67bf704e950002051315",
+  "packageLockSHA256": "53dcfba8c7bd66ff3b6f7ccf475e7caa1e8de0d7fcdc276e573b425ab4b8acab",
+  "runtimeLockSHA256": "ffc418bdea215c38b7df31bb95aee3746f6ea516261cf4a816c690f9d784dd85",
+  "launches": [
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    }
+  ],
+  "expected": {
+    "originalSHA256": "0e57991edb198ad6fff16abb8538931728c99da14208fe4d2dde29078a6d9b00",
+    "changedSHA256": "295db0748db14e3bbb106b5d7e17d43c2fb145fbb17710406bf2d5d0884cd714",
+    "straySHA256": "62e3069c89a608a908924db9dc8ca251c3a68a670741c624d78d2c5752a938d7"
+  },
+  "authentication": "real registration/login/pairing APIs",
+  "modelsCalled": false,
+  "picker": "Only native picker/confirmation callbacks supply synthetic input; real IPC, Runtime, HTTP and authorization.",
+  "scenarios": {
+    "T115-01": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "unconfirmed-workspace",
+          "status": "passed",
+          "error": "Error: Error invoking remote method 'desktop:knowledge:publish': Error: KNOWLEDGE_PUBLISH_WORKSPACE_UNAVAILABLE",
+          "publicationWireRows": 0
+        },
+        {
+          "name": "ui-preview-cancel-walkthrough",
+          "status": "passed",
+          "confirmation": {
+            "title": "确认发布到服务端知识库",
+            "message": "将所选内容上传到平台新建的独立服务端知识库「T115 owned knowledge · 服务端副本 R1」？",
+            "detail": "包含文件：guide.md（text/markdown，46 字节）\n\n服务端副本初始为私有；团队访问必须经过平台可见性申请与审批。你设备上的知识库保持私有，不改变可见性，也不会自动双向同步。取消则不会上传任何内容。",
+            "buttons": [
+              "取消，不上传",
+              "确认发布"
+            ]
+          },
+          "alerts": [
+            "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+            "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+            "定时任务管理不可用：Error invoking remote method 'desktop:schedules': Error: SCHEDULES_UNAUTHENTICATED",
+            "发布未完成：需要已认证会话与已确认的工作目录，且所选文件必须与登记版本完全一致",
+            "触发偏好不可用：Error invoking remote method 'desktop:skill-preferences': Error: SKILL_PREFERENCE_UNAUTHENTICATED",
+            "脚本授权不可用：Error invoking remote method 'desktop:skill-scripts': Error: SKILL_SCRIPT_UNAUTHENTICATED"
+          ],
+          "previewRows": [
+            {
+              "method": "GET",
+              "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/preview",
+              "status": 200
+            }
+          ],
+          "uploadPosts": 0,
+          "confirmPosts": 0,
+          "registryRows": 0,
+          "serverCopyCreated": false,
+          "statusAfterPreview": "none"
+        }
+      ]
+    },
+    "T115-02": {
+      "status": "unexecuted",
+      "cases": [
+        {
+          "name": "confirmed-gate-exact-bytes-multipart",
+          "status": "unexecuted",
+          "dependency": "The installed Runtime confirmed-publish stalled before any platform POST (preview GETs only; no upload, no registry row after 300s) — recorded with the wire tail as a candidate defect observation. The multipart byte-contract is covered by the Server and runtime suites.",
+          "observation": {
+            "registryRows": 1,
+            "wireTail": [
+              {
+                "method": "GET",
+                "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/preview",
+                "status": 200
+              },
+              {
+                "method": "GET",
+                "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication",
+                "status": 200
+              },
+              {
+                "method": "GET",
+                "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/preview",
+                "status": 200
+              },
+              {
+                "method": "POST",
+                "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication",
+                "bodyKeys": [
+                  "confirmed"
+                ],
+                "bytes": 19,
+                "requestSHA256": "cdafc8c1296543876052269c079cb22816a40dff695b2608be2c662554381a6d",
+                "confirmed": true,
+                "status": 200
+              },
+              {
+                "method": "POST",
+                "path": "/api/resources/28bef481-6c5e-4be1-80e3-8456121fd694/documents",
+                "bytes": 243,
+                "requestSHA256": "621f3de2cc3e346589702fb6c8e3f3c8e38e000ef216ae57125fe3c762518b2a",
+                "contentType": "multipart/form-data; boundary=----ideer115dd1c13f06eb45be3645f9db7a4e6a263",
+                "uploadFilename": "guide.md",
+                "uploadBytes": 46,
+                "uploadSHA256": "0e57991edb198ad6fff16abb8538931728c99da14208fe4d2dde29078a6d9b00",
+                "uploadContentType": "text/markdown",
+                "status": 201
+              },
+              {
+                "method": "POST",
+                "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/complete",
+                "bodyKeys": [],
+                "bytes": 2,
+                "requestSHA256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "status": 503
+              }
+            ],
+            "note": "preview GETs render, no confirmed POST, no document upload, no registry row after 300s"
+          }
+        }
+      ]
+    },
+    "T115-03": {
+      "status": "unexecuted",
+      "cases": []
+    },
+    "T115-04": {
+      "status": "unexecuted",
+      "cases": []
+    }
+  },
+  "publishRefusal": {
+    "ipcRejection": null,
+    "confirmation": {
+      "title": "确认发布到服务端知识库",
+      "message": "将所选内容上传到平台新建的独立服务端知识库「T115 owned knowledge · 服务端副本 R1」？",
+      "detail": "包含文件：guide.md（text/markdown，46 字节）\n\n服务端副本初始为私有；团队访问必须经过平台可见性申请与审批。你设备上的知识库保持私有，不改变可见性，也不会自动双向同步。取消则不会上传任何内容。",
+      "buttons": [
+        "取消，不上传",
+        "确认发布"
+      ]
+    },
+    "alerts": [
+      "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+      "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+      "定时任务管理不可用：Error invoking remote method 'desktop:schedules': Error: SCHEDULES_UNAUTHENTICATED",
+      "发布未完成：需要已认证会话与已确认的工作目录，且所选文件必须与登记版本完全一致",
+      "触发偏好不可用：Error invoking remote method 'desktop:skill-preferences': Error: SKILL_PREFERENCE_UNAUTHENTICATED",
+      "脚本授权不可用：Error invoking remote method 'desktop:skill-scripts': Error: SKILL_SCRIPT_UNAUTHENTICATED"
+    ]
+  },
+  "confirmedPublishStall": {
+    "registryRows": 1,
+    "wireTail": [
+      {
+        "method": "GET",
+        "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/preview",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/preview",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication",
+        "bodyKeys": [
+          "confirmed"
+        ],
+        "bytes": 19,
+        "requestSHA256": "cdafc8c1296543876052269c079cb22816a40dff695b2608be2c662554381a6d",
+        "confirmed": true,
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/resources/28bef481-6c5e-4be1-80e3-8456121fd694/documents",
+        "bytes": 243,
+        "requestSHA256": "621f3de2cc3e346589702fb6c8e3f3c8e38e000ef216ae57125fe3c762518b2a",
+        "contentType": "multipart/form-data; boundary=----ideer115dd1c13f06eb45be3645f9db7a4e6a263",
+        "uploadFilename": "guide.md",
+        "uploadBytes": 46,
+        "uploadSHA256": "0e57991edb198ad6fff16abb8538931728c99da14208fe4d2dde29078a6d9b00",
+        "uploadContentType": "text/markdown",
+        "status": 201
+      },
+      {
+        "method": "POST",
+        "path": "/api/resources/b6158b3a-d8b8-4429-8c60-11d39d21d9dc/knowledge-revisions/a0bf4a3f-e8c4-4523-aaa3-ac3ccdc6a211/local-publication/complete",
+        "bodyKeys": [],
+        "bytes": 2,
+        "requestSHA256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status": 503
+      }
+    ],
+    "note": "preview GETs render, no confirmed POST, no document upload, no registry row after 300s"
+  },
+  "credentialCleanup": {
+    "removed": 6,
+    "failures": []
+  },
+  "finishedAt": "2026-11-09T08:11:55.665Z",
+  "workFixture": "C:\\Users\\Neo\\AppData\\Local\\Temp\\ideer115-files-u6qq1U"
+}

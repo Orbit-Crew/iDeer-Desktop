@@ -1,0 +1,281 @@
+{
+  "startedAt": "2026-11-09T08:19:43.044Z",
+  "status": "incomplete",
+  "realProvider": true,
+  "model": "agnes-3.0-flash",
+  "host": {
+    "platform": "win32",
+    "architecture": "x64",
+    "release": "10.0.26300",
+    "version": "Windows 11 Pro",
+    "driverNode": "v22.14.0"
+  },
+  "desktopCandidate": "82d336eae531067ba8daea0c936bfd17c67cc5dd",
+  "desktopCandidateMeaning": "candidate worktree HEAD; the tested tree is bound by installerSHA256/appASARSHA256/runtimeLockSHA256 below",
+  "serverCandidate": "f77261ce86a8efb87b49b1c5687230b36a85e876",
+  "serverSourceSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+  "serverCandidateMeaning": "base commit; actual tested Python tree bound by serverSourceSHA256",
+  "sourceConfigSHA256": "ec7cd2abeacc770eb0020721fce2e1892203b3233497cb42286944657f16305e",
+  "installerSHA256": "326d2f7ed2be260a814c0b8d60c9b172e8e2a189c4c971a0b995137bae84f53d",
+  "appASARSHA256": "11fc8b42206864dc86aaadc047f04ffc875578264513e58a25ca73ba8f4bc873",
+  "driverSHA256": "3ac336568aec9a0217b780da1b206e0800115766663c8f514a7b1ae99f071812",
+  "fixtureSHA256": "e516e9f90f6f48e9f149ecd4dde458fe1f9318311e355b4d9fef682135e38372",
+  "packageLockSHA256": "53dcfba8c7bd66ff3b6f7ccf475e7caa1e8de0d7fcdc276e573b425ab4b8acab",
+  "runtimeLockSHA256": "ffc418bdea215c38b7df31bb95aee3746f6ea516261cf4a816c690f9d784dd85",
+  "launches": [
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "B",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    }
+  ],
+  "expected": {
+    "originalSHA256": "db3beb5ee8924726bd581c48e63c111bbcc6bc7cee3440912c0b99eff8e06e84",
+    "changedSHA256": "dd43207451acd53afa1e22ba67f9be55e86e7416760c09e66f3fa0e08c2d6d26"
+  },
+  "authentication": "real registration/login/pairing APIs",
+  "picker": "Only native picker/confirmation callbacks supply synthetic input; real IPC, Runtime, HTTP, broker and the real model remain real.",
+  "scenarios": {
+    "T116-01": {
+      "status": "incomplete",
+      "cases": [
+        {
+          "name": "server-orchestrated-generation-structured-failure",
+          "status": "passed",
+          "view": {
+            "kbId": "27207f85-de76-40a3-9b8d-f353580a76c0",
+            "revisionId": "4e733faf-94c1-4841-8c1a-4c115acfa60e",
+            "revisionNo": 1,
+            "manifestHash": "abc7cfb393a3c272ddbc627fc45107e89c0c5208d22cc2782d0d98a300f3e751",
+            "status": "failed",
+            "generated": 0,
+            "failed": 1,
+            "entities": [],
+            "relations": [],
+            "sources": [
+              {
+                "documentId": "ce5ef151-7b05-5c96-8f53-7f076cff1c05",
+                "filename": "guide.md",
+                "contentHash": "db3beb5ee8924726bd581c48e63c111bbcc6bc7cee3440912c0b99eff8e06e84",
+                "status": "failed",
+                "errorCode": "GRAPH_DEVICE_UNAVAILABLE"
+              }
+            ]
+          },
+          "graphRows": [
+            {
+              "method": "POST",
+              "path": "/api/resources/27207f85-de76-40a3-9b8d-f353580a76c0/knowledge-revisions/4e733faf-94c1-4841-8c1a-4c115acfa60e/graph",
+              "bodyKeys": [],
+              "bytes": 2,
+              "requestSHA256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+              "documentIds": null,
+              "status": 200
+            },
+            {
+              "method": "GET",
+              "path": "/api/resources/27207f85-de76-40a3-9b8d-f353580a76c0/knowledge-revisions/4e733faf-94c1-4841-8c1a-4c115acfa60e/graph",
+              "status": 200
+            },
+            {
+              "method": "GET",
+              "path": "/api/resources/27207f85-de76-40a3-9b8d-f353580a76c0/knowledge-revisions/4e733faf-94c1-4841-8c1a-4c115acfa60e/graph",
+              "status": 200
+            }
+          ],
+          "materialDispatchRows": 0,
+          "expectedSourceSHA256": "db3beb5ee8924726bd581c48e63c111bbcc6bc7cee3440912c0b99eff8e06e84"
+        },
+        {
+          "name": "completed-real-model-graph",
+          "status": "unexecuted",
+          "observed": {
+            "perDocumentError": "GRAPH_DEVICE_UNAVAILABLE",
+            "materialDispatchRows": 0
+          },
+          "dependency": "The candidate gateway seam (backend/app/gateway/knowledge_seam.py) constructs the knowledge facade without graph_broker_factory, so the observed generation stores a per-document GRAPH_DEVICE_UNAVAILABLE failure and never dispatches local.knowledge.material (material-summary.json stays empty). A completed real-model graph for a device-local revision is staged on that seam wiring, with the model already configured here."
+        },
+        {
+          "name": "material-consent-card-ask-first-remember-deny",
+          "status": "unexecuted",
+          "dependency": "The consent legs need a material dispatch to observe: no local.knowledge.material task reaches the device in this candidate, and the installed Desktop exposes no surface that resolves a device material consent (the chat consent card covers local.files.write only). The ask-first/allow-once contract stays pinned by local-runtime tests."
+        }
+      ]
+    },
+    "T116-02": {
+      "status": "incomplete",
+      "cases": [
+        {
+          "name": "sources-digests-and-local-locate",
+          "status": "passed",
+          "locate": {
+            "kbId": "27207f85-de76-40a3-9b8d-f353580a76c0",
+            "revisionId": "4e733faf-94c1-4841-8c1a-4c115acfa60e",
+            "documentId": "ce5ef151-7b05-5c96-8f53-7f076cff1c05",
+            "filename": "guide.md",
+            "logicalPath": "/workspace/99a54e99-b155-444b-8ae8-a4b1ca455670/guide.md"
+          },
+          "locateRows": [
+            {
+              "method": "GET",
+              "path": "/api/resources/27207f85-de76-40a3-9b8d-f353580a76c0/knowledge-revisions/4e733faf-94c1-4841-8c1a-4c115acfa60e/graph",
+              "status": 200
+            },
+            {
+              "method": "GET",
+              "path": "/api/resources/27207f85-de76-40a3-9b8d-f353580a76c0/knowledge-revisions/4e733faf-94c1-4841-8c1a-4c115acfa60e/graph",
+              "status": 200
+            }
+          ],
+          "note": "The located workspace path never travels to the Server: the locate leg adds only a graph-view GET."
+        },
+        {
+          "name": "manual-usability-pass-with-model-generated-graph",
+          "status": "unexecuted",
+          "dependency": "A click-through usability pass over a completed model-generated graph is staged on T116-01's completed-graph leg."
+        }
+      ]
+    },
+    "T116-03": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "cross-account-invisibility",
+          "status": "passed",
+          "hiddenView": 404,
+          "hiddenGenerate": 404,
+          "hiddenQuery": 404,
+          "graphEntryButtonsForB": 0
+        },
+        {
+          "name": "revision-isolation-R1-R2",
+          "status": "passed",
+          "R2": "not_generated",
+          "R1AfterR2View": "failed",
+          "R2ManifestHash": "6ca404e8b1b0b1830f1c54f80513572f6849bd887703e5699d6ac3e28b59665a",
+          "R1ManifestHash": "abc7cfb393a3c272ddbc627fc45107e89c0c5208d22cc2782d0d98a300f3e751"
+        }
+      ]
+    },
+    "T116-04": {
+      "status": "incomplete",
+      "cases": [
+        {
+          "name": "reopen-page-persistence",
+          "status": "passed",
+          "view": {
+            "kbId": "27207f85-de76-40a3-9b8d-f353580a76c0",
+            "revisionId": "4e733faf-94c1-4841-8c1a-4c115acfa60e",
+            "revisionNo": 1,
+            "manifestHash": "abc7cfb393a3c272ddbc627fc45107e89c0c5208d22cc2782d0d98a300f3e751",
+            "status": "failed",
+            "generated": 0,
+            "failed": 1,
+            "entities": [],
+            "relations": [],
+            "sources": [
+              {
+                "documentId": "ce5ef151-7b05-5c96-8f53-7f076cff1c05",
+                "filename": "guide.md",
+                "contentHash": "db3beb5ee8924726bd581c48e63c111bbcc6bc7cee3440912c0b99eff8e06e84",
+                "status": "failed",
+                "errorCode": "GRAPH_DEVICE_UNAVAILABLE"
+              }
+            ]
+          },
+          "note": "Stored artifacts survive quit and relaunch: the reopened page renders the same frozen manifest, digests, and per-source outcome."
+        },
+        {
+          "name": "device-drift-and-offline-structured-failures",
+          "status": "unexecuted",
+          "dependency": "GRAPH_CONTENT_DRIFTED and device-offline failures arise only when material is dispatched and the device answers; no dispatch occurs in this candidate. The structured per-source failure presentation itself is executed above with the observed fixed category."
+        }
+      ]
+    }
+  },
+  "credentialCleanup": {
+    "removed": 6,
+    "failures": []
+  },
+  "finishedAt": "2026-11-09T08:20:16.131Z",
+  "workFixture": "C:\\Users\\Neo\\AppData\\Local\\Temp\\ideer116-files-cjofEu"
+}

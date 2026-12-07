@@ -1,0 +1,1516 @@
+{
+  "reviewDate": "2026-10-29",
+  "desktopCommit": "22d968f8363a2609c48970eabbaacaac557a65bf",
+  "serverCommit": "b885014730dfae067998d60f40fdee16b68bb1b4",
+  "bindings": {
+    "installerSHA256": [
+      "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2"
+    ],
+    "appASARSHA256": [
+      "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391"
+    ],
+    "serverSourceSHA256": [
+      "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+    ]
+  },
+  "issues": [
+    {
+      "issue": 112,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T112-01",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T112-02",
+          "status": "passed",
+          "caseStatuses": {
+            "404": 1,
+            "passed": 5
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T112-03",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T112-04",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 3
+          },
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T112-03",
+          "name": "draft-local-import-prepare-refusal",
+          "status": "unexecuted",
+          "dependency": "A real configured knowledge provider is required before the facade reaches local-import validation. This response is not counted as the expected 409.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T112-03",
+          "name": "draft-local-import-publish-refusal",
+          "status": "unexecuted",
+          "dependency": "A real configured knowledge provider is required before the facade reaches local-import validation. This response is not counted as the expected 409.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (6893): {\n  \"startedAt\": \"2026-10-28T14:10:13.946Z\",\n  \"status",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "a08afb126fb3b31aaf443c3c13d74ea6563cdeba6eabf6cc023f3c670fa88aba",
+        "current": "5724c9c0a8eb8251dacfe489176bfa0658e95c5e9803176474746fe2b226a6d2",
+        "lf": "d5ee67d4be69f78e7ca0223a6fa1488430c28b1fcf8059a43f3df94f3ab60432"
+      }
+    },
+    {
+      "issue": 113,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T113-01",
+          "status": "unexecuted",
+          "caseStatuses": {
+            "409": 3,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T113-02",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T113-03",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T113-04",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T113-01",
+          "name": "mid-run-R2-drift-drill",
+          "status": "unexecuted",
+          "dependency": "The runtime chat create keeps answering CHAT_NOT_FOUND for the freshly published agent (CHAT_NOT_FOUND); the frozen-visibility semantics are asserted Gateway-side below and covered by the Server suite.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T113-01",
+          "name": "chat-run-R2-drill",
+          "status": "unexecuted",
+          "dependency": "The chat-run R2 drill needs a working chat create for the fresh agent (see the observation above).",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "8104315c07a70b5ed294a1fa4dcbed4650f16dcd0faf84bfcb66659569ef87b5",
+        "current": "b10e34a30ef581311ac9a0bd986d26f5e4ad85d2ad39c7363bc82c6d65c0c527",
+        "lf": "8104315c07a70b5ed294a1fa4dcbed4650f16dcd0faf84bfcb66659569ef87b5"
+      }
+    },
+    {
+      "issue": 114,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T114-01",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 4,
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T114-02",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T114-03",
+          "status": "incomplete",
+          "caseStatuses": {
+            "403": 1,
+            "passed": 2,
+            "failed": 1,
+            "device_offline": 1,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T114-04",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 3
+          },
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T114-01",
+          "name": "installed-dual-ui-walkthrough",
+          "status": "unexecuted",
+          "dependency": "The Web chat entry needs the Next.js frontend served against this Gateway plus a browser login; the selector contract is exercised here through the scope-view API it reads, and the component itself is covered by knowledge-scope-selector tests recorded in the Server report.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T114-03",
+          "name": "paused-local-required-live-run",
+          "status": "unexecuted",
+          "dependency": "A local-only Run that pauses instead of answering needs the model to invoke retrieval against the paused projection; the isolated Gateway has no real model, and paused_local_required receipts are covered by backend automated evidence.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T114-03",
+          "name": "mid-retrieval-disconnect",
+          "status": "unexecuted",
+          "dependency": "A disconnect injected between task dispatch and completion needs broker fault injection against the paired device; covered by backend automated evidence (test_mid_disconnect_failure_is_structured_not_raised).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T114-04",
+          "name": "retrieval-receipt-engine-labels-and-statuses-in-run-evidence",
+          "status": "unexecuted",
+          "dependency": "engine=local_device/server_provider attribution and source_unavailable/paused_local_required retrieval-receipt statuses are produced inside a Run; that needs a real model to invoke retrieval, staged on the model-credentials dependency.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T114-04",
+          "name": "no-cross-engine-score-merge-live",
+          "status": "unexecuted",
+          "dependency": "Merging never happens across engines; the provider engine itself requires a configured knowledge provider (RAGFlow), which is unavailable in the isolated Gateway — recorded like the T112-03 provider dependency.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T114-04",
+          "name": "web-knowledge-scope-selector-visual-walkthrough",
+          "status": "unexecuted",
+          "dependency": "The Web selector (frontend/src/components/workspace/chats/knowledge-scope-selector.tsx) needs the Next.js frontend served and a browser session; the selection surface it reads (GET knowledge-scope, narrow_only, device_online) is verified live above and the component is covered by frontend unit tests in the Server report.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "11b89201e6d7a0446c28e7d43e61e2609a99230e62ada56d54af677bb4eff666",
+        "current": "e7735b3542eba8ad0cfda1936231f69fec392bd81981fdf059332091ef6f7318",
+        "lf": "fc81321ba6f126bc1f9592ebde0c4b0f0ffeda11737c152756a3cfee23139654"
+      }
+    },
+    {
+      "issue": 115,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T115-01",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 2,
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": true
+        },
+        {
+          "id": "T115-02",
+          "status": "unexecuted",
+          "caseStatuses": {
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T115-03",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T115-04",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T115-01",
+          "name": "publish-cancel-dialog",
+          "status": "unexecuted",
+          "dependency": "The confirmation dialog never opened and no IPC rejection was surfaced; captured observation recorded. The refusal (no upload) is asserted from the wire data.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T115-02",
+          "name": "confirmed-gate-exact-bytes-multipart",
+          "status": "unexecuted",
+          "dependency": "The installed Runtime confirmed-publish stalled before any platform POST (preview GETs only; no upload, no registry row after 300s) — recorded with the wire tail as a candidate defect observation. The multipart byte-contract is covered by the Server and runtime suites.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "�����������Ч��ӦΪ��,���� (3069): {\n  \"startedAt\": \"2026-10-29T03:18:26.727Z\",\n  \"status\": \"",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "3f002ad818a0a54f892ce25bec2bfe9cbfe6a31fe3a7d3b6e7f7f46413b36b2b",
+        "current": "3c8ac47e366458b2a916d67d011eb428550ffc5b4b6c48cb99a8de6cbbe6e366",
+        "lf": "3f002ad818a0a54f892ce25bec2bfe9cbfe6a31fe3a7d3b6e7f7f46413b36b2b"
+      }
+    },
+    {
+      "issue": 116,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T116-01",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T116-02",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T116-03",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T116-04",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T116-01",
+          "name": "completed-real-model-graph",
+          "status": "unexecuted",
+          "dependency": "The candidate gateway seam (backend/app/gateway/knowledge_seam.py) constructs the knowledge facade without graph_broker_factory, so the observed generation stores a per-document GRAPH_DEVICE_UNAVAILABLE failure and never dispatches local.knowledge.material (material-summary.json stays empty). A completed real-model graph for a device-local revision is staged on that seam wiring, with the model already configured here.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T116-01",
+          "name": "material-consent-card-ask-first-remember-deny",
+          "status": "unexecuted",
+          "dependency": "The consent legs need a material dispatch to observe: no local.knowledge.material task reaches the device in this candidate, and the installed Desktop exposes no surface that resolves a device material consent (the chat consent card covers local.files.write only). The ask-first/allow-once contract stays pinned by local-runtime tests.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T116-02",
+          "name": "manual-usability-pass-with-model-generated-graph",
+          "status": "unexecuted",
+          "dependency": "A click-through usability pass over a completed model-generated graph is staged on T116-01's completed-graph leg.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T116-04",
+          "name": "device-drift-and-offline-structured-failures",
+          "status": "unexecuted",
+          "dependency": "GRAPH_CONTENT_DRIFTED and device-offline failures arise only when material is dispatched and the device answers; no dispatch occurs in this candidate. The structured per-source failure presentation itself is executed above with the observed fixed category.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [
+        "request-summary.json",
+        "server-source-files.json"
+      ],
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "06a2a5da933f569d9538f942389116a028a5275227f58f069133d694b213f3f2",
+        "current": "3ac336568aec9a0217b780da1b206e0800115766663c8f514a7b1ae99f071812",
+        "lf": "06a2a5da933f569d9538f942389116a028a5275227f58f069133d694b213f3f2"
+      }
+    },
+    {
+      "issue": 117,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T117-01",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 5
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T117-02",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 6
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T117-03",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 4,
+            "unexecuted": 3
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T117-04",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 2
+          },
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T117-03",
+          "name": "structured-ask-refusal-display",
+          "status": "unexecuted",
+          "dependency": "The structured refusal payload (answerAvailable=false with per-document categories) never reaches the device: the #116 material-consent approval surface is not reachable in installed automation (chat consent covers local.files.write only) and no knowledge provider exists to serve material (T112-03 503 precedent).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T117-03",
+          "name": "gapped-generation-fails-each-document",
+          "status": "unexecuted",
+          "dependency": "The R2 graph view stayed unreachable (non-200) inside the 540s window — generation parked on the material gap; the per-document category is pinned by the Server suites.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T117-03",
+          "name": "GRAPH_CONTENT_DRIFTED-drift-presentation",
+          "status": "unexecuted",
+          "dependency": "Drift injection needs material whose consent can be approved on the device; the deterministic drift category is pinned by the Server suites and the gapped categories above are the live equivalents.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (7927): {\n  \"startedAt\": \"2026-10-29T06:10:13.013Z\",\n  \"status",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "64281e0ffb683017f18f33c8bfd48c4d9c35fb3a680b45b655eebab231834b2d",
+        "current": "f60ad222b23e0846c3a8d417ee2dd2a29117b6f909ac9d2c8bc794b87e6402ba",
+        "lf": "64281e0ffb683017f18f33c8bfd48c4d9c35fb3a680b45b655eebab231834b2d"
+      }
+    },
+    {
+      "issue": 118,
+      "status": "failed",
+      "scenarios": [
+        {
+          "id": "T118-01",
+          "status": "unexecuted",
+          "caseStatuses": {
+            "passed": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T118-02",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T118-03",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T118-04",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (6183): {\n  \"startedAt\": \"2026-10-28T22:25:47.545Z\",\n  \"status",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "2cbcf37404587fd11b24f4f0701e9b19e712e74a6c5052838c8db56b4726b74e",
+        "current": "a5f461b6132966e3e09dd528fb34a31eb8632329b7cd58881427fe6ed70ed6a4",
+        "lf": "aa9ac2dd307bd9878f7f0f3a757eea976d9c0c3cfc125f5d4e44248c3e857a09"
+      }
+    },
+    {
+      "issue": 119,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T119-01",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 2,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T119-02",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T119-03",
+          "status": "incomplete",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 3
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T119-04",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 1,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": true
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T119-01",
+          "name": "completed-target-qianwang-fanhui-walk",
+          "status": "unexecuted",
+          "dependency": "A completed page is unreachable in this environment: the frozen-document material ask (local.knowledge.material) is a LEVEL_1 local consent, and the installed app has no answerable surface for it (the tray decide path is tray-UI-only and the chat consent surface matches local.files.write only), so the ask times out and the page is honestly recorded as skipped. The isolated environment also has no knowledge provider (same dependency precedent as T112-03).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T119-01",
+          "name": "backlinks-name-completed-sources",
+          "status": "unexecuted",
+          "dependency": "A completed page is unreachable in this environment: the frozen-document material ask (local.knowledge.material) is a LEVEL_1 local consent, and the installed app has no answerable surface for it (the tray decide path is tray-UI-only and the chat consent surface matches local.files.write only), so the ask times out and the page is honestly recorded as skipped. The isolated environment also has no knowledge provider (same dependency precedent as T112-03).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T119-03",
+          "name": "missing-link-dead-end-presentation",
+          "status": "unexecuted",
+          "dependency": "A completed page is unreachable in this environment: the frozen-document material ask (local.knowledge.material) is a LEVEL_1 local consent, and the installed app has no answerable surface for it (the tray decide path is tray-UI-only and the chat consent surface matches local.files.write only), so the ask times out and the page is honestly recorded as skipped. The isolated environment also has no knowledge provider (same dependency precedent as T112-03).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T119-03",
+          "name": "non-completed-target-not-clickable",
+          "status": "unexecuted",
+          "dependency": "A completed page is unreachable in this environment: the frozen-document material ask (local.knowledge.material) is a LEVEL_1 local consent, and the installed app has no answerable surface for it (the tray decide path is tray-UI-only and the chat consent surface matches local.files.write only), so the ask times out and the page is honestly recorded as skipped. The isolated environment also has no knowledge provider (same dependency precedent as T112-03).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T119-03",
+          "name": "flood-bounds-200-100-100-200",
+          "status": "unexecuted",
+          "dependency": "Flooding the projection to its caps (200 pages / 100 resolved links / 100 missing targets / 200 association rows) needs that many completed model-generated pages or model-extracted graph rows; links only derive from completed bodies, and completed pages are unreachable here for the dependency recorded on T119-01. The caps themselves are pinned end to end by the runtime and Server unit suites.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T119-04",
+          "name": "revision-context-change-resets-index-and-body",
+          "status": "unexecuted",
+          "dependency": "The R1 index panel never renders in this fixture (staged in T119-01), so the UI context switch has no panel to exercise. The server-side contract is asserted above: R1 keeps its frozen manifest beside R2 and R2 carries its own manifest.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T119-04",
+          "name": "reopen-old-session-binds-old-revision",
+          "status": "unexecuted",
+          "dependency": "Same index-render dependency as the context leg; the reopened session binds the old revision server-side (asserted above against the frozen manifest hash).",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "93c0368cc17d11c068208f2eaa383d7a88d72a89bb38bdfe32a9ac31335afc89",
+        "current": "80ba0c386125323a6b6bb23ea0e350331ee8a7e94a6166a976e69864d615139f",
+        "lf": "93c0368cc17d11c068208f2eaa383d7a88d72a89bb38bdfe32a9ac31335afc89"
+      }
+    },
+    {
+      "issue": 120,
+      "status": "passed",
+      "scenarios": [
+        {
+          "id": "T120-01",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 6
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T120-02",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 3
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T120-03",
+          "status": "passed",
+          "caseStatuses": {
+            "404": 2,
+            "passed": 3
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T120-04",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 3,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": true
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T120-04",
+          "name": "model-echoes-V1-marker",
+          "status": "unexecuted",
+          "dependency": "LocalSandboxProvider fixture does not mount run-skill-views into the model tool roots (/mnt/skills); the model was asked to read the mounted skill and honestly reported it cannot. Docker sandbox deployments mount the view.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T120-04",
+          "name": "model-echoes-V2-marker",
+          "status": "unexecuted",
+          "dependency": "Same /mnt/skills local-sandbox limitation.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (1669): {\n  \"startedAt\": \"2026-10-28T19:17:59.056Z\",\n  \"status",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "4c061945658b002fd430decefda0fb4a7f318509e0a00281817bf53073b694ab",
+        "current": "c8a6984295977b0cabcfab1bd7f185206589eb382f64fd2901cfcac378a4803c",
+        "lf": "4c061945658b002fd430decefda0fb4a7f318509e0a00281817bf53073b694ab"
+      }
+    },
+    {
+      "issue": 121,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T121-01",
+          "status": "passed",
+          "caseStatuses": {
+            "204": 1,
+            "passed": 4,
+            "unexecuted": 5
+          },
+          "passedWithUnexecuted": true
+        },
+        {
+          "id": "T121-02",
+          "status": "incomplete",
+          "caseStatuses": {
+            "409": 2,
+            "passed": 3,
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T121-03",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T121-04",
+          "status": "passed",
+          "caseStatuses": {
+            "unexecuted": 2,
+            "passed": 3
+          },
+          "passedWithUnexecuted": true
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T121-01",
+          "name": "ui-edit-put-relays-five-fields",
+          "status": "unexecuted",
+          "dependency": "The SkillSection re-mounts on every Server projection refresh, detaching the preference controls mid-interaction (5 retry attempts recorded). The PUT contract is asserted server-side above (204 + skill_trigger_preference_updated audit) and the UI button relays the identical fixed IPC channel pinned by the security guardrail tests.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-01",
+          "name": "server-bounds-refusal-surfaces-without-drift",
+          "status": "unexecuted",
+          "dependency": "The UI walk races the projection refresh (controls detach mid-interaction); the identical bounds contract is asserted through the API (422 + unchanged stored row) and the UI button relays the same fixed IPC channel pinned by the security guardrail tests.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-01",
+          "name": "keyword-restore-after-refused-save",
+          "status": "unexecuted",
+          "dependency": "Same projection-refresh race family; the stored keywords already equal T121_HIT (asserted above), so there is nothing left to restore.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-01",
+          "name": "preference-hit-real-model-run",
+          "status": "unexecuted",
+          "dependency": "The model provider answered ReadTimeout inside the 120s budget (environment latency); the injection contract is proven by the archived selection snapshot and the applied audit, asserted below.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-01",
+          "name": "explicit-selection-injects-without-any-keyword",
+          "status": "unexecuted",
+          "dependency": "The explicit-selection run ended error on the model-provider/environment path (ReadTimeout or interruption family, runId 68fa6b2e-26c0-4fef-9a75-2909a68fa2c4, modelError \"model provider error\"); the injection contract for this leg is proven by the archived selection snapshot of the hit run.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-02",
+          "name": "required-dependency-made-invisible-refusal",
+          "status": "unexecuted",
+          "dependency": "Driving a required closure dependency invisible needs a visibility reduction on a resource the runner can see; every resource in this fixture is the runner's own (registered accounts get no department), visibility expansion needs platform approval, and resources have no delete endpoint — the A/B user API cannot reach that state. The rule itself is unchanged existing closure behavior pinned by the Server suite (same audit family as the 409 above).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-04",
+          "name": "model-echo-T121_CONTENT_V1",
+          "status": "unexecuted",
+          "dependency": "LocalSandboxProvider fixture does not mount run-skill-views into the model tool roots (/mnt/skills); the model was asked to read the mounted skill and could not. Docker sandbox deployments mount the view.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T121-04",
+          "name": "model-echo-T121_CONTENT_V2",
+          "status": "unexecuted",
+          "dependency": "LocalSandboxProvider fixture does not mount run-skill-views into the model tool roots (/mnt/skills); the model was asked to read the mounted skill and could not. Docker sandbox deployments mount the view.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (2251): {\n  \"startedAt\": \"2026-10-29T11:16:34.229Z\",\n  \"status",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "2e1726e3d3c8e727102f87ad4101830f71ae8bc8019f80b5276189868024dd4b",
+        "current": "51616ddc5619a5101f343820c1eaaf5f44e738c18e18ce3edcff00bf76a34b17",
+        "lf": "2e1726e3d3c8e727102f87ad4101830f71ae8bc8019f80b5276189868024dd4b"
+      }
+    },
+    {
+      "issue": 122,
+      "status": "incomplete",
+      "scenarios": [
+        {
+          "id": "T122-01",
+          "status": "incomplete",
+          "caseStatuses": {
+            "400": 1,
+            "passed": 4,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T122-02",
+          "status": "passed",
+          "caseStatuses": {
+            "passed": 2,
+            "denied": 1,
+            "unexecuted": 2,
+            "device_offline": 1
+          },
+          "passedWithUnexecuted": true
+        },
+        {
+          "id": "T122-03",
+          "status": "passed",
+          "caseStatuses": {
+            "403": 1,
+            "passed": 2,
+            "unexecuted": 1
+          },
+          "passedWithUnexecuted": true
+        },
+        {
+          "id": "T122-04",
+          "status": "passed",
+          "caseStatuses": {
+            "403": 1,
+            "denied": 1,
+            "unexecuted": 1,
+            "passed": 1
+          },
+          "passedWithUnexecuted": true
+        },
+        {
+          "id": "T122-05",
+          "status": "incomplete",
+          "caseStatuses": {
+            "409": 1,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T122-01",
+          "name": "device-representative-execution-with-bound-receipt",
+          "status": "unexecuted",
+          "dependency": "No reachable approval surface exists for local.skill.script on the installed Desktop: the chat consent card filters to local.files.write (platform_chat.py _consents) and the tray decision surface is not attached in desktop mode. The settings-rule bypass would execute but stamp basis \"policy\", which the Server receipt archive refuses for completed skill receipts (receipt_archive.py), poisoning the session. Covered at runtime-test level per the Desktop report; recorded here as unexecuted+dependency.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-01",
+          "name": "device-consent-approve-then-remember-silent",
+          "status": "unexecuted",
+          "dependency": "Same approval-surface dependency; remember additionally requires a tray-origin always decision (consent_coord.py), which no installed-UI surface can express.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-02",
+          "name": "device-default-off-asks-and-executes-nothing",
+          "status": "unexecuted",
+          "dependency": "No reachable approval surface exists for local.skill.script on the installed Desktop (chat consent card filters to local.files.write; tray decision surface not attached in desktop mode), so the ask never settles to consent_required within the driver window. Nothing executed: the task carries no result and the archive stays empty (asserted).",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-02",
+          "name": "retry-after-relaunch-asks-again",
+          "status": "unexecuted",
+          "dependency": "Same approval-surface dependency as device-default-off-asks-and-executes-nothing; the retried ask also stays unsettled.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-03",
+          "name": "changed-script-bytes-reauthorization-on-server",
+          "status": "unexecuted",
+          "dependency": "No real surface republishes different script bytes into the same frozen resource (skill-draft carries script members forward; re-import collides on slug). The device leg covers byte drift with SKILL_SCRIPT_CONTENT_MISMATCH (T122-01) and the unit suite covers the server-side category.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-04",
+          "name": "authorization-card-list-and-empty-state",
+          "status": "unexecuted",
+          "dependency": "The mount-time list IPC raced the runtime-restart window (RUNTIME_UNAVAILABLE/timeout family) and the Alert replaced the honest empty-state text inside the driver window. The registry itself is honestly empty: the direct list returns zero authorizations (asserted) and the runtime snapshot carries skillScriptAuthorizations: [].",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-05",
+          "name": "interrupted-receipt-upload-server-restart-recovery",
+          "status": "unexecuted",
+          "dependency": "Rides the durable outbox covered by the runtime suite; a dedicated Server-restart exercise stays staged per both reports.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T122-05",
+          "name": "durable-projections-survive-power-cycle",
+          "status": "unexecuted",
+          "dependency": "Same mount-time list-IPC/restart race as the T122-04 empty-state leg; the durable projection is asserted from the direct list (zero authorizations) and the restored task ledger (asserted).",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [],
+      "manifest": {
+        "count": 2195,
+        "sha256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "canonicalSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+        "mismatches": [],
+        "missingFromRecord": []
+      },
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (13667): {\n  \"startedAt\": \"2026-10-29T13:14:54.029Z\",\n  \"statu",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "5e0d34a8f7cc23dae0f8a52b5a1b3a0fa05248c095739db2892f26177157fa07",
+        "current": "3c0c215b5cda55316f33a2e3d47cb91a4219bead8f1488c83ccefa82afb559b3",
+        "lf": "5e0d34a8f7cc23dae0f8a52b5a1b3a0fa05248c095739db2892f26177157fa07"
+      }
+    },
+    {
+      "issue": 123,
+      "status": "failed",
+      "scenarios": [
+        {
+          "id": "T123-01",
+          "status": "unexecuted",
+          "caseStatuses": {
+            "passed": 3,
+            "unexecuted": 2
+          },
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T123-02",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T123-03",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        },
+        {
+          "id": "T123-04",
+          "status": "unexecuted",
+          "caseStatuses": {},
+          "passedWithUnexecuted": false
+        }
+      ],
+      "dependencies": [
+        {
+          "scenario": "T123-01",
+          "name": "controlled-mcp-tool-discovery-and-consented-echo",
+          "status": "unexecuted",
+          "dependency": "The tray supervisor (tray.py desktop-mode combination) did not announce the controlled MCP tools to the paired device inside the driver window in this Playwright-driven fixture; the controlled configuration, managed copy re-hash, platform registration and removal legs are asserted above and below. The stdio echo chain is covered end-to-end by the runtime tests (test_connector_install.py) per the Desktop report.",
+          "verbatimInSupplement": false
+        },
+        {
+          "scenario": "T123-01",
+          "name": "consented-echo-known-output",
+          "status": "unexecuted",
+          "dependency": "Tray-started MCP discovery never announced the tools in this fixture; the echo/write/escape legs stay unexecuted here and remain covered by the runtime stdio tests.",
+          "verbatimInSupplement": false
+        }
+      ],
+      "missing": [
+        "request-summary.json",
+        "server-source-files.json"
+      ],
+      "bindings": {
+        "installerSHA256": {
+          "value": "5bb8fb587d25e1705cd21f7753d105c6d9c9f6abae46767b6fe9ead206f18ba2",
+          "inSupplement": true,
+          "ready": null
+        },
+        "appASARSHA256": {
+          "value": "2d1c60436a0bfc702dc29b3d5291caf92e3837c591620ea0cb4dce691efdc391",
+          "inSupplement": true,
+          "ready": null
+        },
+        "serverSourceSHA256": {
+          "value": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+          "inSupplement": true,
+          "ready": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745"
+        }
+      },
+      "commandExit": 1,
+      "commandErrorPrefix": "����Ķ�����Ч��ӦΪ��:����}���� (3326): {\n  \"startedAt\": \"2026-10-28T23:54:56.916Z\",\n  \"status",
+      "cleanup": {
+        "credentials": {
+          "removed": 6,
+          "failures": []
+        },
+        "gateway": {
+          "exited": true
+        },
+        "proxy": {
+          "closed": true,
+          "remainingSockets": 0
+        }
+      },
+      "driver": {
+        "record": "bb27b0604f02b6cd4f24025d404dd688f21950778e1ce36350c5305366929084",
+        "current": "1e8e5ca66f52e7df01520c0e298cc938d64fb4444e1c0cfe5c64dfeaf4444a8f",
+        "lf": "4271d5a4849de3620d1f84af3acc2f9f99091a963f73d5d2974cc6dbed2aaedf"
+      }
+    }
+  ],
+  "policyRows": [
+    {
+      "path": "docs/acceptance/issue-112/report.md",
+      "expectedSHA256": "66de7c74847d7be4f4e63d9c9d6041e879631930d7f7847ffa844055a3e1256c",
+      "actualSHA256": "66de7c74847d7be4f4e63d9c9d6041e879631930d7f7847ffa844055a3e1256c",
+      "expectedLines": 98,
+      "actualLines": 98
+    },
+    {
+      "path": "docs/acceptance/issue-113/report.md",
+      "expectedSHA256": "fc6c3cbb2714af52aa055ed40e8c5c461cfc8e5e93da7448de2e8bdcd1c95a67",
+      "actualSHA256": "fc6c3cbb2714af52aa055ed40e8c5c461cfc8e5e93da7448de2e8bdcd1c95a67",
+      "expectedLines": 146,
+      "actualLines": 146
+    },
+    {
+      "path": "docs/acceptance/issue-114/report.md",
+      "expectedSHA256": "2bc336d218043020a3ea82ca584b21e99f49362f1849a0cc3510ee59fbf17e5d",
+      "actualSHA256": "2bc336d218043020a3ea82ca584b21e99f49362f1849a0cc3510ee59fbf17e5d",
+      "expectedLines": 113,
+      "actualLines": 113
+    },
+    {
+      "path": "docs/acceptance/issue-115/report.md",
+      "expectedSHA256": "cf540e754e153e189d886c0cabefd8ba757e4add69d8606c5920820c9f438c3e",
+      "actualSHA256": "cf540e754e153e189d886c0cabefd8ba757e4add69d8606c5920820c9f438c3e",
+      "expectedLines": 162,
+      "actualLines": 162
+    },
+    {
+      "path": "docs/acceptance/issue-116/report.md",
+      "expectedSHA256": "848c5fb7453134c19f4f0f8438416476c7499b0c5754fffd05dbc5423a6fa838",
+      "actualSHA256": "848c5fb7453134c19f4f0f8438416476c7499b0c5754fffd05dbc5423a6fa838",
+      "expectedLines": 131,
+      "actualLines": 131
+    },
+    {
+      "path": "docs/acceptance/issue-117/report.md",
+      "expectedSHA256": "6c5ef34bc5eb53a6008d8fdb35b685be57143991813acbb88cd49adfb47a5769",
+      "actualSHA256": "6c5ef34bc5eb53a6008d8fdb35b685be57143991813acbb88cd49adfb47a5769",
+      "expectedLines": 130,
+      "actualLines": 130
+    },
+    {
+      "path": "docs/acceptance/issue-118/report.md",
+      "expectedSHA256": "674be8f1869c670a467ef2a13f9f95b301950d6315fd8a12764e9b1c0a7b274b",
+      "actualSHA256": "674be8f1869c670a467ef2a13f9f95b301950d6315fd8a12764e9b1c0a7b274b",
+      "expectedLines": 163,
+      "actualLines": 163
+    },
+    {
+      "path": "docs/acceptance/issue-119/report.md",
+      "expectedSHA256": "5f09c9b9f98672b701c109118be77e275bd67b0cfad650a24e0b87f031bb0341",
+      "actualSHA256": "5f09c9b9f98672b701c109118be77e275bd67b0cfad650a24e0b87f031bb0341",
+      "expectedLines": 110,
+      "actualLines": 110
+    },
+    {
+      "path": "docs/acceptance/issue-120/report.md",
+      "expectedSHA256": "866adbcbfb76160f8ede5a42ff6bd2e4e2a73aaafe5e54db316183706237a4c2",
+      "actualSHA256": "866adbcbfb76160f8ede5a42ff6bd2e4e2a73aaafe5e54db316183706237a4c2",
+      "expectedLines": 119,
+      "actualLines": 119
+    },
+    {
+      "path": "docs/acceptance/issue-121/report.md",
+      "expectedSHA256": "db60ac553410038f9eea9fb323cf50b7b7ff666b5c5104a9fa51518dace83e5f",
+      "actualSHA256": "db60ac553410038f9eea9fb323cf50b7b7ff666b5c5104a9fa51518dace83e5f",
+      "expectedLines": 157,
+      "actualLines": 157
+    },
+    {
+      "path": "docs/acceptance/issue-122/report.md",
+      "expectedSHA256": "13c74e7e9ea89cc509d42a0531140b540fff8719d3b5e1a4eac441360b33dfe8",
+      "actualSHA256": "13c74e7e9ea89cc509d42a0531140b540fff8719d3b5e1a4eac441360b33dfe8",
+      "expectedLines": 159,
+      "actualLines": 159
+    },
+    {
+      "path": "docs/acceptance/issue-123/report.md",
+      "expectedSHA256": "c800b7e84751f7a2f1fe9c1f610e3430c73bfe01103a0ddf67022fd0889772c2",
+      "actualSHA256": "c800b7e84751f7a2f1fe9c1f610e3430c73bfe01103a0ddf67022fd0889772c2",
+      "expectedLines": 134,
+      "actualLines": 134
+    }
+  ],
+  "governance": {
+    "schema_version": 1,
+    "candidate": {
+      "mode": "worktree",
+      "revision": null,
+      "head": "b885014730dfae067998d60f40fdee16b68bb1b4"
+    },
+    "counts": {
+      "findings": 0,
+      "errors": 0,
+      "warnings": 0,
+      "by_rule": {}
+    },
+    "findings": []
+  },
+  "published": [
+    {
+      "key": "broker",
+      "repo": "Orbit-Crew/iDeer",
+      "url": "https://github.com/Orbit-Crew/iDeer/issues/169"
+    },
+    {
+      "key": "environment",
+      "repo": "Orbit-Crew/iDeer",
+      "url": "https://github.com/Orbit-Crew/iDeer/issues/170"
+    },
+    {
+      "key": "acceptance",
+      "repo": "Orbit-Crew/iDeer",
+      "url": "https://github.com/Orbit-Crew/iDeer/issues/171"
+    },
+    {
+      "key": "approval",
+      "repo": "Orbit-Crew/iDeer-Desktop",
+      "url": "https://github.com/Orbit-Crew/iDeer-Desktop/issues/39"
+    },
+    {
+      "key": "refresh",
+      "repo": "Orbit-Crew/iDeer-Desktop",
+      "url": "https://github.com/Orbit-Crew/iDeer-Desktop/issues/40"
+    },
+    {
+      "key": "revoke",
+      "repo": "Orbit-Crew/iDeer-Desktop",
+      "url": "https://github.com/Orbit-Crew/iDeer-Desktop/issues/41"
+    },
+    {
+      "key": "publish",
+      "repo": "Orbit-Crew/iDeer-Desktop",
+      "url": "https://github.com/Orbit-Crew/iDeer-Desktop/issues/42"
+    },
+    {
+      "key": "encoding",
+      "repo": "Orbit-Crew/iDeer-Desktop",
+      "url": "https://github.com/Orbit-Crew/iDeer-Desktop/issues/43"
+    }
+  ]
+}

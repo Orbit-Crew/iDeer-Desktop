@@ -1,0 +1,521 @@
+{
+  "startedAt": "2026-11-09T08:21:05.294Z",
+  "status": "incomplete",
+  "host": {
+    "platform": "win32",
+    "architecture": "x64",
+    "release": "10.0.26300",
+    "version": "Windows 11 Pro",
+    "driverNode": "v22.14.0"
+  },
+  "desktopCandidate": "82d336eae531067ba8daea0c936bfd17c67cc5dd",
+  "desktopCandidateMeaning": "worktree base commit; the driven tree is this worktree as installed",
+  "serverCandidate": "f77261ce86a8efb87b49b1c5687230b36a85e876",
+  "serverSourceSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+  "serverCandidateMeaning": "base commit; actual tested Python tree bound by serverSourceSHA256",
+  "model": "agnes-3.0-flash",
+  "realProvider": true,
+  "installerSHA256": "326d2f7ed2be260a814c0b8d60c9b172e8e2a189c4c971a0b995137bae84f53d",
+  "appASARSHA256": "11fc8b42206864dc86aaadc047f04ffc875578264513e58a25ca73ba8f4bc873",
+  "driverSHA256": "f60ad222b23e0846c3a8d417ee2dd2a29117b6f909ac9d2c8bc794b87e6402ba",
+  "fixtureSHA256": "62dfbaae7ad2c4b9e4dc5abf48dd5b289ee9144d470b9a3c39d61cb892ae3c81",
+  "packageLockSHA256": "53dcfba8c7bd66ff3b6f7ccf475e7caa1e8de0d7fcdc276e573b425ab4b8acab",
+  "runtimeLockSHA256": "ffc418bdea215c38b7df31bb95aee3746f6ea516261cf4a816c690f9d784dd85",
+  "launches": [
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    }
+  ],
+  "authentication": "real registration/login/pairing APIs",
+  "picker": "Only native picker/confirmation callbacks supply synthetic input; real IPC, Runtime, HTTP and authorization.",
+  "runSessions": "None. Scoped graph query/ask and graph generation are Server-orchestrated endpoints (run_oneshot_llm on the Server); this driver creates no chat thread and no Desktop Run, so the Runtime SSE consumption timeout (Orbit-Crew/iDeer-Desktop#37) cannot affect any wait. Every model-adjacent settlement is observed by Gateway API polling, the issue-120 terminal(threadId, runId) pattern.",
+  "scenarios": {
+    "T117-01": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "two-frozen-revisions-registered",
+          "status": "passed",
+          "first": {
+            "id": "31b5f554-4d87-4d3f-a52d-8048fe605518",
+            "resource_id": "b31fbbb3-4f47-4a99-8f14-81366ef102ca",
+            "revision_no": 1,
+            "status": "draft",
+            "manifest_hash": "862b506879ab46e8a035fd6db34f148fac573916f81dd75a11b94fe6d2e0c9f6",
+            "document_count": 2,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:21:14.914734",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "6a88cade-594f-5c8d-9b4e-898eb137b0b1",
+                "content_hash": "ce9a2fd211cbf61dbb3320e4f2c74a9ffe830d70156900d309264a009180751b",
+                "filename": "guide.md",
+                "size_bytes": 53,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "d6bff6b2-5e0b-4b74-a17b-e40f2a647ec3"
+                }
+              },
+              {
+                "document_id": "0659065c-d3a1-51d9-9e17-b09511001b98",
+                "content_hash": "b5211686549a7d1c6fbb4b3a55552dbc652c2bcfc493ecd04637648de7884ef4",
+                "filename": "policy.md",
+                "size_bytes": 57,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "d6bff6b2-5e0b-4b74-a17b-e40f2a647ec3"
+                }
+              }
+            ]
+          },
+          "second": {
+            "id": "a5017391-7794-41ae-826e-fe4d5d7a4fa9",
+            "resource_id": "b31fbbb3-4f47-4a99-8f14-81366ef102ca",
+            "revision_no": 2,
+            "status": "draft",
+            "manifest_hash": "f3ede89fc4e625b59db777100b6667f959c47407df43f92c52ca3ba64a393e14",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:21:15.479491",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "71953651-b57f-5b6d-bce5-8c85dbe163e4",
+                "content_hash": "178c5c82948f054474562e40c9eb012155c8d6edaef93a254c95f4d53097e661",
+                "filename": "guide.md",
+                "size_bytes": 59,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "d6bff6b2-5e0b-4b74-a17b-e40f2a647ec3"
+                }
+              }
+            ]
+          },
+          "guideV1SHA256": "ce9a2fd211cbf61dbb3320e4f2c74a9ffe830d70156900d309264a009180751b",
+          "guideV2SHA256": "178c5c82948f054474562e40c9eb012155c8d6edaef93a254c95f4d53097e661"
+        },
+        {
+          "name": "view-bound-to-frozen-revision-with-scope-block",
+          "status": "passed",
+          "view": {
+            "knowledge_base_id": "b31fbbb3-4f47-4a99-8f14-81366ef102ca",
+            "revision_id": "31b5f554-4d87-4d3f-a52d-8048fe605518",
+            "revision_no": 1,
+            "manifest_hash": "862b506879ab46e8a035fd6db34f148fac573916f81dd75a11b94fe6d2e0c9f6",
+            "status": "not_generated",
+            "generated": 0,
+            "failed": 0,
+            "documents": [
+              {
+                "document_id": "6a88cade-594f-5c8d-9b4e-898eb137b0b1",
+                "filename": "guide.md",
+                "status": "not_generated"
+              },
+              {
+                "document_id": "0659065c-d3a1-51d9-9e17-b09511001b98",
+                "filename": "policy.md",
+                "status": "not_generated"
+              }
+            ],
+            "sources": [
+              {
+                "document_id": "6a88cade-594f-5c8d-9b4e-898eb137b0b1",
+                "filename": "guide.md",
+                "content_hash": "ce9a2fd211cbf61dbb3320e4f2c74a9ffe830d70156900d309264a009180751b",
+                "status": "not_generated",
+                "error_code": null
+              },
+              {
+                "document_id": "0659065c-d3a1-51d9-9e17-b09511001b98",
+                "filename": "policy.md",
+                "content_hash": "b5211686549a7d1c6fbb4b3a55552dbc652c2bcfc493ecd04637648de7884ef4",
+                "status": "not_generated",
+                "error_code": null
+              }
+            ],
+            "entities": [],
+            "relations": []
+          },
+          "scopeSummary": "当前范围：2 个文档（guide.md、policy.md）"
+        },
+        {
+          "name": "scope-narrows-only-by-explicit-uncheck",
+          "status": "passed",
+          "emptyScopeButtonsDisabled": true
+        },
+        {
+          "name": "scoped-search-posts-selected-scope",
+          "status": "passed",
+          "post": {
+            "method": "POST",
+            "path": "/api/resources/b31fbbb3-4f47-4a99-8f14-81366ef102ca/knowledge-revisions/31b5f554-4d87-4d3f-a52d-8048fe605518/graph/query",
+            "bytes": 75,
+            "requestSHA256": "a78d9236027beac318f189a87df70377b5d671bd12d657334a09e89ad34182a9",
+            "bodyKeys": [
+              "document_ids",
+              "query"
+            ],
+            "documentCount": 1,
+            "status": 200
+          },
+          "emptyResultText": "所选范围内没有匹配的实体或关系。"
+        },
+        {
+          "name": "widening-reposts-the-explicit-scope",
+          "status": "passed",
+          "post": {
+            "method": "POST",
+            "path": "/api/resources/b31fbbb3-4f47-4a99-8f14-81366ef102ca/knowledge-revisions/31b5f554-4d87-4d3f-a52d-8048fe605518/graph/query",
+            "bytes": 115,
+            "requestSHA256": "c38ff5a71a84a745245b4f57380b805a8f005c141086796eb619fa636db7d31b",
+            "bodyKeys": [
+              "document_ids",
+              "query"
+            ],
+            "documentCount": 2,
+            "status": 200
+          }
+        }
+      ]
+    },
+    "T117-02": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "prevalidation-empty-scope",
+          "status": "passed",
+          "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_SCOPE_INVALID",
+          "postsAdded": 0
+        },
+        {
+          "name": "prevalidation-malformed-scope",
+          "status": "passed",
+          "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_SCOPE_INVALID",
+          "postsAdded": 0
+        },
+        {
+          "name": "prevalidation-blank-query",
+          "status": "passed",
+          "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_QUERY_INVALID",
+          "postsAdded": 0
+        },
+        {
+          "name": "prevalidation-overlong-search",
+          "status": "passed",
+          "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_QUERY_INVALID",
+          "postsAdded": 0
+        },
+        {
+          "name": "prevalidation-overlong-ask",
+          "status": "passed",
+          "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_QUERY_INVALID",
+          "postsAdded": 0
+        },
+        {
+          "name": "server-refusals-bypass-ui",
+          "status": "passed",
+          "hiddenQuery": 404,
+          "hiddenAsk": 404,
+          "foreignDocumentQuery": 409,
+          "foreignDocumentAsk": 409,
+          "emptyScope": 422,
+          "emptyQuestion": 422,
+          "malformedScope": 422,
+          "bodies": {
+            "foreign": {
+              "success": false,
+              "data": null,
+              "error": {
+                "code": "INTERNAL_ERROR",
+                "message": "Documents outside this revision's frozen scope: 71953651-b57f-5b6d-bce5-8c85dbe163e4"
+              },
+              "detail": "Documents outside this revision's frozen scope: 71953651-b57f-5b6d-bce5-8c85dbe163e4"
+            },
+            "hidden": {
+              "success": false,
+              "data": null,
+              "error": {
+                "code": "INTERNAL_ERROR",
+                "message": "Resource b31fbbb3-4f47-4a99-8f14-81366ef102ca not found"
+              },
+              "detail": "Resource b31fbbb3-4f47-4a99-8f14-81366ef102ca not found"
+            }
+          }
+        }
+      ]
+    },
+    "T117-03": {
+      "status": "incomplete",
+      "cases": [
+        {
+          "name": "ask-device-budget-refusal",
+          "status": "passed",
+          "completedBefore": 3,
+          "completedAfter": 4,
+          "alertTexts": [],
+          "note": "Either the scoped ask POST parks server-side on the #116 material-consent request and the device HTTP budget (15s) ends the UI call first, or the Server completes it inside the budget; both are recorded."
+        },
+        {
+          "name": "structured-ask-refusal-display",
+          "status": "unexecuted",
+          "dependency": "The structured refusal payload (answerAvailable=false with per-document categories) never reaches the device: the #116 material-consent approval surface is not reachable in installed automation (chat consent covers local.files.write only) and no knowledge provider exists to serve material (T112-03 503 precedent)."
+        },
+        {
+          "name": "generate-device-budget-refusal-and-context-reset",
+          "status": "passed",
+          "alertTexts": []
+        },
+        {
+          "name": "gapped-generation-fails-each-document",
+          "status": "unexecuted",
+          "dependency": "The R2 graph view stayed unreachable (non-200) inside the 540s window — generation parked on the material gap; the per-document category is pinned by the Server suites."
+        },
+        {
+          "name": "ask-refused-server-side-without-answer",
+          "status": "passed",
+          "post": {
+            "method": "POST",
+            "path": "/api/resources/b31fbbb3-4f47-4a99-8f14-81366ef102ca/knowledge-revisions/31b5f554-4d87-4d3f-a52d-8048fe605518/graph/ask",
+            "bytes": 132,
+            "requestSHA256": "0d4472d98c458640ad1c30b655c994826241755b4d382785635c15c752eb5e92",
+            "bodyKeys": [
+              "document_ids",
+              "question"
+            ],
+            "documentCount": 1,
+            "status": 200
+          },
+          "note": "HTTP 200 with the structured refusal body; the model is never invoked over a gapped scope, so modelsCalled stays false. The body itself is intentionally not recorded."
+        },
+        {
+          "name": "GRAPH_CONTENT_DRIFTED-drift-presentation",
+          "status": "unexecuted",
+          "dependency": "Drift injection needs material whose consent can be approved on the device; the deterministic drift category is pinned by the Server suites and the gapped categories above are the live equivalents."
+        },
+        {
+          "name": "scoped-query-over-failed-scope",
+          "status": "passed",
+          "query": {
+            "knowledge_base_id": "b31fbbb3-4f47-4a99-8f14-81366ef102ca",
+            "revision_id": "a5017391-7794-41ae-826e-fe4d5d7a4fa9",
+            "revision_no": 2,
+            "manifest_hash": "f3ede89fc4e625b59db777100b6667f959c47407df43f92c52ca3ba64a393e14",
+            "status": "failed",
+            "query": "T117",
+            "scope": [
+              {
+                "document_id": "71953651-b57f-5b6d-bce5-8c85dbe163e4",
+                "filename": "guide.md",
+                "content_hash": "178c5c82948f054474562e40c9eb012155c8d6edaef93a254c95f4d53097e661",
+                "status": "failed",
+                "error_code": "GRAPH_DEVICE_UNAVAILABLE"
+              }
+            ],
+            "entities": [],
+            "relations": []
+          }
+        }
+      ]
+    },
+    "T117-04": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "commands-bound-to-exact-kb-and-revision",
+          "status": "passed",
+          "scopedPosts": 12
+        },
+        {
+          "name": "reopen-original-session-view-does-not-drift",
+          "status": "passed",
+          "R1": {
+            "knowledge_base_id": "b31fbbb3-4f47-4a99-8f14-81366ef102ca",
+            "revision_id": "31b5f554-4d87-4d3f-a52d-8048fe605518",
+            "revision_no": 1,
+            "manifest_hash": "862b506879ab46e8a035fd6db34f148fac573916f81dd75a11b94fe6d2e0c9f6",
+            "status": "not_generated",
+            "generated": 0,
+            "failed": 0,
+            "documents": [
+              {
+                "document_id": "6a88cade-594f-5c8d-9b4e-898eb137b0b1",
+                "filename": "guide.md",
+                "status": "not_generated"
+              },
+              {
+                "document_id": "0659065c-d3a1-51d9-9e17-b09511001b98",
+                "filename": "policy.md",
+                "status": "not_generated"
+              }
+            ],
+            "sources": [
+              {
+                "document_id": "6a88cade-594f-5c8d-9b4e-898eb137b0b1",
+                "filename": "guide.md",
+                "content_hash": "ce9a2fd211cbf61dbb3320e4f2c74a9ffe830d70156900d309264a009180751b",
+                "status": "not_generated",
+                "error_code": null
+              },
+              {
+                "document_id": "0659065c-d3a1-51d9-9e17-b09511001b98",
+                "filename": "policy.md",
+                "content_hash": "b5211686549a7d1c6fbb4b3a55552dbc652c2bcfc493ecd04637648de7884ef4",
+                "status": "not_generated",
+                "error_code": null
+              }
+            ],
+            "entities": [],
+            "relations": []
+          },
+          "R2": {
+            "knowledge_base_id": "b31fbbb3-4f47-4a99-8f14-81366ef102ca",
+            "revision_id": "a5017391-7794-41ae-826e-fe4d5d7a4fa9",
+            "revision_no": 2,
+            "manifest_hash": "f3ede89fc4e625b59db777100b6667f959c47407df43f92c52ca3ba64a393e14",
+            "status": "failed",
+            "generated": 0,
+            "failed": 1,
+            "documents": [
+              {
+                "document_id": "71953651-b57f-5b6d-bce5-8c85dbe163e4",
+                "filename": "guide.md",
+                "status": "failed",
+                "entity_count": 0,
+                "relation_count": 0,
+                "error_code": "GRAPH_DEVICE_UNAVAILABLE"
+              }
+            ],
+            "sources": [
+              {
+                "document_id": "71953651-b57f-5b6d-bce5-8c85dbe163e4",
+                "filename": "guide.md",
+                "content_hash": "178c5c82948f054474562e40c9eb012155c8d6edaef93a254c95f4d53097e661",
+                "status": "failed",
+                "error_code": "GRAPH_DEVICE_UNAVAILABLE"
+              }
+            ],
+            "entities": [],
+            "relations": []
+          }
+        }
+      ]
+    }
+  },
+  "prevalidationAlerts": [
+    {
+      "name": "empty-scope",
+      "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_SCOPE_INVALID",
+      "alerts": [
+        "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+        "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+        "配对后的设备可通过 Runtime 接收 Server 签名任务。尚未配置设备时，任务不可用。",
+        "任务存平台、由平台计时与发起；换电脑任务跟账号走。设备上线后错过的计划点补跑一次并标记，也可按任务设为跳过。"
+      ]
+    },
+    {
+      "name": "malformed-scope",
+      "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_SCOPE_INVALID",
+      "alerts": [
+        "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+        "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+        "配对后的设备可通过 Runtime 接收 Server 签名任务。尚未配置设备时，任务不可用。",
+        "任务存平台、由平台计时与发起；换电脑任务跟账号走。设备上线后错过的计划点补跑一次并标记，也可按任务设为跳过。"
+      ]
+    },
+    {
+      "name": "blank-query",
+      "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_QUERY_INVALID",
+      "alerts": [
+        "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+        "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+        "配对后的设备可通过 Runtime 接收 Server 签名任务。尚未配置设备时，任务不可用。",
+        "任务存平台、由平台计时与发起；换电脑任务跟账号走。设备上线后错过的计划点补跑一次并标记，也可按任务设为跳过。"
+      ]
+    },
+    {
+      "name": "overlong-search",
+      "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_QUERY_INVALID",
+      "alerts": [
+        "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+        "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+        "配对后的设备可通过 Runtime 接收 Server 签名任务。尚未配置设备时，任务不可用。",
+        "任务存平台、由平台计时与发起；换电脑任务跟账号走。设备上线后错过的计划点补跑一次并标记，也可按任务设为跳过。"
+      ]
+    },
+    {
+      "name": "overlong-ask",
+      "rejection": "Error: Error invoking remote method 'desktop:knowledge:graph': Error: KNOWLEDGE_GRAPH_QUERY_INVALID",
+      "alerts": [
+        "平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED",
+        "平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED",
+        "配对后的设备可通过 Runtime 接收 Server 签名任务。尚未配置设备时，任务不可用。",
+        "任务存平台、由平台计时与发起；换电脑任务跟账号走。设备上线后错过的计划点补跑一次并标记，也可按任务设为跳过。"
+      ]
+    }
+  ],
+  "askBudgetObservation": {
+    "completedBefore": 3,
+    "completedAfter": 4,
+    "alertTexts": []
+  },
+  "r2PollTimeout": {
+    "note": "R2 graph view never returned 200 inside the window; the generation is parked server-side on the material gap."
+  },
+  "credentialCleanup": {
+    "removed": 6,
+    "failures": []
+  },
+  "finishedAt": "2026-11-09T08:22:12.217Z",
+  "workFixture": "C:\\Users\\Neo\\AppData\\Local\\Temp\\ideer117-files-mm4f1c"
+}

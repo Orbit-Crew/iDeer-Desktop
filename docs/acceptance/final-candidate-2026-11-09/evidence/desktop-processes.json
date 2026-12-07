@@ -1,0 +1,151 @@
+[
+  {
+    "stage": "initial-launch",
+    "expected": "running",
+    "timestamp": "2026-11-09T07:24:12.744Z",
+    "elapsedMs": 5759,
+    "processes": [
+      {
+        "ProcessId": 361432,
+        "ParentProcessId": 179620,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 364672,
+        "ParentProcessId": 361432,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 333292,
+        "ParentProcessId": 361432,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 364628,
+        "ParentProcessId": 361432,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      }
+    ]
+  },
+  {
+    "stage": "before-ui-quit",
+    "expected": "running",
+    "timestamp": "2026-11-09T07:24:23.034Z",
+    "elapsedMs": 16047,
+    "processes": [
+      {
+        "ProcessId": 361432,
+        "ParentProcessId": 179620,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 364672,
+        "ParentProcessId": 361432,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 333292,
+        "ParentProcessId": 361432,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 364628,
+        "ParentProcessId": 361432,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      }
+    ]
+  },
+  {
+    "stage": "after-ui-quit",
+    "expected": "exited",
+    "timestamp": "2026-11-09T07:24:29.073Z",
+    "elapsedMs": 22086,
+    "processes": []
+  },
+  {
+    "stage": "restart-before-native-close",
+    "expected": "running",
+    "timestamp": "2026-11-09T07:24:34.738Z",
+    "elapsedMs": 27751,
+    "processes": [
+      {
+        "ProcessId": 365560,
+        "ParentProcessId": 358572,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 363484,
+        "ParentProcessId": 365560,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 364916,
+        "ParentProcessId": 365560,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 363576,
+        "ParentProcessId": 365560,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      }
+    ]
+  },
+  {
+    "stage": "after-native-close-still-resident",
+    "expected": "running",
+    "timestamp": "2026-11-09T07:24:37.571Z",
+    "elapsedMs": 30584,
+    "processes": [
+      {
+        "ProcessId": 365560,
+        "ParentProcessId": 358572,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 363484,
+        "ParentProcessId": 365560,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 364916,
+        "ParentProcessId": 365560,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      },
+      {
+        "ProcessId": 363576,
+        "ParentProcessId": 365560,
+        "Name": "ideer-desktop.exe",
+        "ExecutablePath": "G:\\code\\iDeer-Desktop\\.tmp\\install-smoke\\ideer-desktop-installed\\ideer-desktop.exe"
+      }
+    ]
+  },
+  {
+    "stage": "after-resident-quit",
+    "expected": "exited",
+    "timestamp": "2026-11-09T07:24:42.647Z",
+    "elapsedMs": 35660,
+    "processes": []
+  },
+  {
+    "stage": "after-close-to-exit",
+    "expected": "exited",
+    "timestamp": "2026-11-09T07:24:49.756Z",
+    "elapsedMs": 42769,
+    "processes": []
+  }
+]
