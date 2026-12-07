@@ -1,0 +1,152 @@
+[
+  {
+    "name": "runtime-source",
+    "command": [
+      ".venv/bin/python",
+      "scripts/verify-runtime-source.py"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T01:16:28.874345+00:00",
+    "elapsedSeconds": 0.066,
+    "exitCode": 0
+  },
+  {
+    "name": "runtime-static",
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "local-runtime",
+      "--select",
+      "E9,F63,F7,F82"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T01:16:29.009358+00:00",
+    "elapsedSeconds": 0.095,
+    "exitCode": 0
+  },
+  {
+    "name": "runtime-tests",
+    "command": [
+      ".venv/bin/python",
+      "-I",
+      "-m",
+      "pytest",
+      "local-runtime/tests",
+      "-q",
+      "-rs",
+      "--junitxml=artifacts/issue-97/linux/runtime-tests.xml"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:33:55.339473+00:00",
+    "elapsedSeconds": 9.641,
+    "exitCode": 0
+  },
+  {
+    "name": "wheel-build",
+    "command": [
+      "uv",
+      "--cache-dir",
+      "/tmp/ideer-97-uv-cache",
+      "build",
+      "--wheel",
+      "--out-dir",
+      "artifacts/issue-97/linux/wheels",
+      "local-runtime"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:34:03.885153+00:00",
+    "elapsedSeconds": 1.573,
+    "exitCode": 0
+  },
+  {
+    "name": "wheel-install",
+    "command": [
+      "uv",
+      "--cache-dir",
+      "/tmp/ideer-97-uv-cache",
+      "pip",
+      "install",
+      "--offline",
+      "--target",
+      ".cache/Linux wheel with spaces",
+      "artifacts/issue-97/linux/wheels/ideer_local_runtime-0.1.0-py3-none-any.whl"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:34:40.649104+00:00",
+    "elapsedSeconds": 0.132,
+    "exitCode": 0
+  },
+  {
+    "name": "wheel-smoke",
+    "command": [
+      "/usr/bin/python3.12",
+      "docs/acceptance/issue-97/evidence/linux/wheel-smoke.py",
+      ".cache/Linux wheel with spaces"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:37:51.345318+00:00",
+    "elapsedSeconds": 2.889,
+    "exitCode": 0
+  },
+  {
+    "name": "desktop-checks",
+    "command": [
+      "python",
+      "-c",
+      "import subprocess,sys; commands=[[\"npm\",\"run\",\"verify:provenance\"],[\"npm\",\"run\",\"typecheck\"],[\"npm\",\"test\"],[\"npm\",\"run\",\"build\"],[\"node\",\"scripts/acceptance-graph.cjs\",\"artifacts/issue-97/linux\"]]; results=[subprocess.call(c) for c in commands]; sys.exit(any(results))"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:34:20.090075+00:00",
+    "elapsedSeconds": 15.719,
+    "exitCode": 0
+  },
+  {
+    "name": "dependency-graph",
+    "command": [
+      "npm",
+      "ls",
+      "--all",
+      "--json"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:34:20.102905+00:00",
+    "elapsedSeconds": 1.117,
+    "exitCode": 0
+  },
+  {
+    "name": "desktop-smoke",
+    "command": [
+      "env",
+      "DESKTOP_EVIDENCE_DIR=artifacts/issue-97/linux/ui",
+      "xvfb-run",
+      "-a",
+      "npm",
+      "run",
+      "test:desktop"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:34:43.328885+00:00",
+    "elapsedSeconds": 3.403,
+    "exitCode": 0
+  },
+  {
+    "name": "signed-mcp",
+    "command": [
+      "env",
+      "IDEER_TEST_EVIDENCE=artifacts/issue-97/linux",
+      ".venv/bin/python",
+      "-I",
+      "-m",
+      "pytest",
+      "docs/acceptance/issue-97/evidence/linux/test_signed_mcp.py",
+      "-q",
+      "--junitxml=artifacts/issue-97/linux/signed-mcp.xml"
+    ],
+    "cwd": "<repo>",
+    "startedAt": "2026-10-18T05:36:22.828680+00:00",
+    "elapsedSeconds": 1.506,
+    "exitCode": 0
+  }
+]

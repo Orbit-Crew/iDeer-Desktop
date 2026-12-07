@@ -14,6 +14,15 @@ closed/completed before work. No Server source was modified.
 Current status: passed for the applicable modern Windows scenarios T97-01 through
 T97-05. Real Win7 remains unexecuted under #131. No issue state or release was changed.
 
+Linux supplement, 2026-10-18: [Linux execution report](linux-report.md) records
+228 Runtime regressions passed, five Windows-only skips, one additional signed
+MCP acceptance passed, four Desktop tests passed and one Windows-only skip,
+plus real Electron UI and independent wheel checks. The Linux automatic lane
+passes. Native Linux bundled-runtime installation and authenticated Desktop
+lifecycle remain incomplete because this candidate distributes Windows Python
+and uses Windows Credential Manager. These results do not extend the Windows
+installer claim to Linux or Win7.
+
 Installer: `dist/ideer-desktop-0.1.0-windows-x64-setup.exe`, SHA-256
 `120836be315ca49d7433dc149abe4535a892767b1acff1d02e8e27b91113cb61`.
 Installed app.asar SHA-256:

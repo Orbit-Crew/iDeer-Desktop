@@ -1,0 +1,22 @@
+{
+  "result": "passed",
+  "electron": "22.3.27",
+  "ipc": [
+    "desktop:quit",
+    "desktop:runtime:start",
+    "desktop:runtime:stop",
+    "desktop:status"
+  ],
+  "dependencies": [
+    "@ant-design/icons",
+    "antd",
+    "antd/locale/zh_CN",
+    "electron",
+    "node:child_process",
+    "node:fs",
+    "node:path",
+    "react",
+    "react-dom/client",
+    "zustand"
+  ]
+}
