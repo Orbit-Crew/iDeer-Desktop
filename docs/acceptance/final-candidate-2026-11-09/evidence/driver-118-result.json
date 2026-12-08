@@ -1,0 +1,243 @@
+{
+  "startedAt": "2026-11-09T08:23:03.371Z",
+  "status": "failed",
+  "host": {
+    "platform": "win32",
+    "architecture": "x64",
+    "release": "10.0.26300",
+    "version": "Windows 11 Pro",
+    "driverNode": "v22.14.0"
+  },
+  "desktopCandidate": "82d336eae531067ba8daea0c936bfd17c67cc5dd",
+  "desktopCandidateMeaning": "worktree base commit; the driven tree is this worktree as installed",
+  "serverCandidate": "f77261ce86a8efb87b49b1c5687230b36a85e876",
+  "serverSourceSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+  "serverCandidateMeaning": "base commit; actual tested Python tree bound by serverSourceSHA256",
+  "model": "agnes-3.0-flash",
+  "realProvider": true,
+  "installerSHA256": "326d2f7ed2be260a814c0b8d60c9b172e8e2a189c4c971a0b995137bae84f53d",
+  "appASARSHA256": "11fc8b42206864dc86aaadc047f04ffc875578264513e58a25ca73ba8f4bc873",
+  "driverSHA256": "a5f461b6132966e3e09dd528fb34a31eb8632329b7cd58881427fe6ed70ed6a4",
+  "fixtureSHA256": "4a34b68cbd9a765f3a0cdd078cc1fb5216e73d205acd31c3e2de5446a314d1a4",
+  "packageLockSHA256": "53dcfba8c7bd66ff3b6f7ccf475e7caa1e8de0d7fcdc276e573b425ab4b8acab",
+  "runtimeLockSHA256": "ffc418bdea215c38b7df31bb95aee3746f6ea516261cf4a816c690f9d784dd85",
+  "launches": [
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    }
+  ],
+  "authentication": "real registration/login/pairing APIs",
+  "picker": "Only native picker/confirmation callbacks supply synthetic input; real IPC, Runtime, HTTP and authorization.",
+  "runSessions": "None. Wiki generation and page reads are Server-orchestrated endpoints (run_oneshot_llm on the Server); this driver creates no chat thread and no Desktop Run, so the Runtime SSE consumption timeout (Orbit-Crew/iDeer-Desktop#37) cannot affect any wait. Every model-adjacent settlement is observed by Gateway API polling, the issue-120 terminal(threadId, runId) pattern.",
+  "scenarios": {
+    "T118-01": {
+      "status": "unexecuted",
+      "cases": [
+        {
+          "name": "frozen-revision-registered",
+          "status": "passed",
+          "revision": {
+            "id": "2881a6c5-e978-4f4a-a118-b4192be15511",
+            "resource_id": "e8411923-9d0b-4052-8953-fa9ca3c5d0c3",
+            "revision_no": 1,
+            "status": "draft",
+            "manifest_hash": "6cd2587102d400042cad53d9f431820081bb416847e8765aba225d3a45744ca1",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:23:09.805011",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "5ea6dc14-efba-5c3c-953b-784089aef24d",
+                "content_hash": "87907db239083f1aa8868fe443e5f70be81fc9d9b5d4f7153f2e3a9372f87094",
+                "filename": "guide.md",
+                "size_bytes": 62,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "8153a16e-6463-4cbb-87f1-ca1aa2ec6557"
+                }
+              }
+            ]
+          },
+          "guideSHA256": "87907db239083f1aa8868fe443e5f70be81fc9d9b5d4f7153f2e3a9372f87094"
+        },
+        {
+          "name": "view-before-generation-is-honest",
+          "status": "passed",
+          "view": {
+            "knowledge_base_id": "e8411923-9d0b-4052-8953-fa9ca3c5d0c3",
+            "revision_id": "2881a6c5-e978-4f4a-a118-b4192be15511",
+            "revision_no": 1,
+            "manifest_hash": "6cd2587102d400042cad53d9f431820081bb416847e8765aba225d3a45744ca1",
+            "status": "not_generated",
+            "generated": 0,
+            "failed": 0,
+            "skipped": 0,
+            "pages": [
+              {
+                "document_id": "5ea6dc14-efba-5c3c-953b-784089aef24d",
+                "filename": "guide.md",
+                "title": "",
+                "content_hash": "87907db239083f1aa8868fe443e5f70be81fc9d9b5d4f7153f2e3a9372f87094",
+                "status": "not_generated",
+                "error_code": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "generate-device-budget-refusal-and-context-reset",
+          "status": "passed",
+          "alertTexts": [],
+          "note": "The wiki generate POST is parked server-side by the #116 material-consent request; the device HTTP budget (15s) ends the UI call first. The server-side orchestration continues and is asserted below."
+        }
+      ]
+    },
+    "T118-02": {
+      "status": "unexecuted",
+      "cases": []
+    },
+    "T118-03": {
+      "status": "unexecuted",
+      "cases": []
+    },
+    "T118-04": {
+      "status": "unexecuted",
+      "cases": []
+    }
+  },
+  "error": "TypeError: Cannot read properties of undefined (reading 'status')",
+  "stack": "TypeError: Cannot read properties of undefined (reading 'status')\n    at main (G:\\code\\iDeer-Desktop\\scripts\\acceptance\\issue-118\\desktop.cjs:168:26)",
+  "failureStatus": {
+    "version": "0.2.0",
+    "server": "connected",
+    "runtime": {
+      "process": "running",
+      "connection": "connected",
+      "tasks": [],
+      "pid": 368680,
+      "login": {
+        "state": "authenticated",
+        "account": "t100-a@test.com",
+        "device": "T100 isolated device A",
+        "error": "",
+        "deviceId": "8153a16e-6463-4cbb-87f1-ca1aa2ec6557"
+      },
+      "workspace": {
+        "state": "ready",
+        "logicalRoot": "/workspace/527a9043-1982-4136-a6cd-abc2b8809d36"
+      },
+      "compatibility": {
+        "level": "compatible",
+        "disabledCapabilities": [],
+        "error": "",
+        "notes": "未发布兼容声明，仅保留已支持的旧协议 1 行为。",
+        "advice": "旧协议 1 兼容。权限仍由 Server 与本地策略决定。",
+        "candidateCombo": {
+          "desktop": "0.2.0",
+          "runtime": "3.12.10",
+          "server": "591f80c-runtime-compat-20261025"
+        },
+        "actualCombo": {
+          "desktop": "0.2.0",
+          "runtime": "3.12.10",
+          "server": "591f80c-runtime-compat-20261025"
+        },
+        "declarationHash": "",
+        "legacy": true
+      },
+      "installDrain": false,
+      "activeTasks": 0,
+      "unknownWriteEffects": 0,
+      "backgroundRuns": [],
+      "directoryGrants": [],
+      "knowledgeImports": [
+        {
+          "id": "326a0abc4fddcbd58470f1c638faa52b23fd01fa94e13015347c862134311cec",
+          "kbId": "e8411923-9d0b-4052-8953-fa9ca3c5d0c3",
+          "revisionId": "2881a6c5-e978-4f4a-a118-b4192be15511",
+          "revisionNo": 1,
+          "manifestHash": "6cd2587102d400042cad53d9f431820081bb416847e8765aba225d3a45744ca1",
+          "documentCount": 1,
+          "status": "registered",
+          "errorCode": "",
+          "createdAt": "2026-11-09 08:23:09",
+          "projectId": "",
+          "supersededBy": "",
+          "source": null,
+          "documents": [
+            {
+              "filename": "guide.md",
+              "sha256": "87907db239083f1aa8868fe443e5f70be81fc9d9b5d4f7153f2e3a9372f87094",
+              "bytes": 62,
+              "mime": "text/markdown"
+            }
+          ],
+          "index": {
+            "state": "ready",
+            "documents": 1,
+            "indexedDocuments": 1,
+            "servableDocuments": 1,
+            "driftedDocuments": 0,
+            "builtAt": "2026-11-09T08:23:09Z",
+            "error": ""
+          }
+        }
+      ],
+      "knowledgeImportStorageError": "",
+      "knowledgeFolderImport": null,
+      "knowledgeIndexRebuild": null,
+      "knowledgeIndexStorageError": "",
+      "datasets": [],
+      "datasetsStorageError": "",
+      "knowledgePublications": [],
+      "knowledgePublishStorageError": "",
+      "skillImports": [],
+      "skillImportStorageError": "",
+      "skillScriptAuthorizations": [],
+      "skillScriptStorageError": "",
+      "connectors": [],
+      "connectorStorageError": "",
+      "projectBindings": [],
+      "projectBindingStorageError": "",
+      "migrationLedger": [],
+      "migrationStorageError": "",
+      "agentTerminal": {
+        "running": []
+      },
+      "agentTerminalStorageError": "",
+      "receiptStorageError": "",
+      "receiptScope": "a5bbfcbd55216f051679b8f691a63098fbcd80d22d9518e54fa72771b9fed776"
+    }
+  },
+  "failureUI": "iDeer Desktop\n会话\n全部会话\n散会话\n平台会话管理不可用：Error invoking remote method 'desktop:threads': Error: THREADS_UNAUTHENTICATED\n平台项目管理不可用：Error invoking remote method 'desktop:projects': Error: PROJECTS_UNAUTHENTICATED\n\n版本 0.1.0\n\n项目管理\n旧版迁移\n设置\n退出应用\n平台聊天与历史\n刷新资源与历史\n由 Server 编排，凭证保留在系统安全存储中\n选择已发布 Agent\n可选：选择 Agent 已包含的 Skill\n新建平台聊天\n重新打开平台 Thread\n本机 Runtime\n本机 Runtime\n配对后的设备可通过 Runtime 接收 Server 签名任务。尚未配置设备时，任务不可用。\n定时任务 \n新建\n任务存平台、由平台计时与发起；换电脑任务跟账号走。设备上线后错过的计划点补跑一次并标记，也可按任务设为跳过。\n定时任务管理不可用：Error invoking remote method 'desktop:schedules': Error: SCHEDULES_UNAUTHENTICATED\n还没有定时任务。登录后点击「新建」创建一个，平台会按计划在本地时区发起执行。\n每次执行会话可在平台的会话列表中查看（会话关联）；执行记录按计划点幂等，不会重复执行。\n本机 Runtime\n平台账号与设备绑定\n在系统浏览器登录已有账号或 SSO，核对设备后确认绑定。完成交换前，桌面业务会话为未认证。\n在浏览器登录并绑定此设备\n桌面业务会话：已认证\n账号：t100-a@test.com · 设备：T100 isolated device A\n退出账号\n切换账号或重新绑定设备\n退出会停止任务并取消待审批，保留隔离记录。同账号原设备重登可恢复授权；切换账号将建立新的设备绑定。\n进程：运行中 （PID 368680）\n设备连接：已连接\n启动 Runtime\n停止 Runtime\n工作目录\n按会话需要将文件名或文本发送到 Server 和模型，不自动上传整目录。目录不登记为平台 Resource。授权限当前账号与设备，切换目录后旧路径失效。\n/workspace/527a9043-1982-4136-a6cd-abc2b8809d36\n选择并授权目录\n在原聊天中可选择仅允许一次，或持续允许所选目录及子目录的文本新建与覆盖。目录授权不允许执行脚本。\n持续目录授权\n当前账号与设备没有持续文本写入授权。\n本地知识导入\n把工作目录中的文件显式导入为你的私有平台知识库版本：设备侧真实解析 PDF/DOCX/XLSX/CSV 与文本文件并在导入记录中标注每份文件的解析结果（解析器与版本、页/表定位），旧版二进制格式如实标记；平台只登记文件名、大小、类型与 SHA-256 清单，原文件与解析结果不会自动上传。每次导入生成新的不可变版本。\n选择文件并导入\n已登记版本 R1 · 1 个文件\n知识库 e8411923-9d0b-4052-8953-fa9ca3c5d0c3 · 版本 2881a6c5-e978-4f4a-a118-b4192be15511 · 2026-11-09 08:23:09\n清单指纹：6cd2587102d400042cad53d9f431820081bb416847e8765aba225d3a45744ca1\nguide.md（text/markdown，62 字节）\n发布此版本到服务端…\n服务端发布记录\n把你登记过的私有版本显式发布为平台上的独立服务端知识库副本：先预览内容与去向，确认后才上传；副本初始为私有，团队访问须经平台可见性申请与审批。设备端知识库保持私有，发布不会自动双向同步，也不会替换正在运行的知识版本。\n当前账号与设备尚无发布记录。\n知识图谱\n知识图谱\n针对已登记的知识库版本，由平台统一编排生成实体与关系；来源始终绑定冻结版本与文档指纹，可定位回本机授权来源。跨账号或其他范围的版本不会显示。\nR1 · e8411923-9d0b-4052-8953-fa9ca3c5d0c3\n查看图谱\n生成图谱\n生成相似图\n知识 Wiki\n知识 Wiki\n针对已登记的知识库版本，由平台统一编排生成 Wiki 页面；页面与来源始终绑定冻结版本与文档指纹，进度、跳过和部分失败如实展示。导航索引、链接反链与关联图均由该冻结版本自身的产物推导，缺失目标如实标注，不会伪造可访问页面。跨账号或其他范围的版本不会显示。\nR1 · e8411923-9d0b-4052-8953-fa9ca3c5d0c3\n查看Wiki\n重新生成\n导航索引\n清空展示状态\n版本 R1 · 生成失败 · 成功 0 · 失败 0 · 跳过 1\n清单指纹：6cd2587102d400042cad53d9f431820081bb416847e8765aba225d3a45744ca1\n页面列表\nguide.md · 已跳过：GRAPH_DEVICE_UNAVAILABLE\n来源 guide.md · 冻结位置 1/1 · 文档指纹：87907db239083f1aa8868fe443e5f70be81fc9d9b5d4f7153f2e3a9372f87094\n技能包导入\n技能包导入\n选择一个 Markdown、ZIP 或目录技能包：先在设备侧预览正文、脚本、引用与指纹，确认后才上传为你的私有平台技能草稿；发布版本需再次确认，走平台既有的草稿校验与发布流程。取消或未确认的包不会上传，本地草稿也不会在设备上执行。\n导入 Markdown 技能…\n导入 ZIP 技能…\n导入目录技能…\n触发偏好（Server 端匹配）\n为本人账号的技能配置启用、关键词、始终注入、适用 Agent 与优先级。配置仅保存到 Server；Server 在 Run 准备时按既有规则完成匹配注入（明确选用优先、空关键词始终注入、每次最多注入一个、可见性/发布/依赖闭包重新校验）。桌面端不匹配、不驱动模型；进行中的 Run 不受后续修改影响。\n触发偏好不可用：Error invoking remote method 'desktop:skill-preferences': Error: SKILL_PREFERENCE_UNAUTHENTICATED\n当前账号尚无技能触发偏好。\n脚本授权（设备本地）\n自定义技能脚本默认关闭。每次执行都会先在本机确认；勾选“记住”只对当前脚本内容与声明的环境范围生效——脚本或范围变化会重新询问。撤销后再次执行需要重新批准；目录授权、技能共享和内置身份都不能代替脚本审批。\n脚本授权不可用：Error invoking remote method 'desktop:skill-scripts': Error: SKILL_SCRIPT_UNAUTHENTICATED\n本地连接器组件\n把本机的一个组件目录安装为仅本人可用的受管 Connector：本机校验版本、依赖与入口后生成受控配置， 平台只登记名称、版本与指纹身份。运行绑定与数据目录留在本设备，不会同步为其他设备可运行的配置。\n安装本地连接器组件…\n当前账号与设备尚无已安装的连接器。\n表格数据集\n把本机的一个 XLSX/CSV 表格文件导入为真实数据集：设备侧解析全部工作表（CSV 为单表）， 逐列识别类型（数字/布尔/日期时间/文本），并按文件内容指纹去重。数据集登记关联当前选中的 平台项目，原件留在本机不上传；删除只移除登记记录，不删原件。\n导入将关联项目：当前未选中平台项目（登记为未关联）\n绑定知识版本（可选）：\n导入表格数据集…\n当前账号与设备尚无数据集登记。\n执行回执历史\n重连只补传回执，不会重做操作。未确认和结果待核实的记录会持续保留；此处最多显示最近 20 条，存储不受显示数量限制。\n共 0 条 · 待确认 0 · 已确认 0 · 结果待核实 0 · 已清理标记 0\n清理已确认回执\n较新回执\n较早回执\n近期任务\n暂无任务记录\n更新检查与离线导入\n在线检查使用已配对 Server 提供的受控地址；离线导入选择 manifest.json（同目录需有 manifest.sig）。 两条路径都只做签名、完整性与兼容性校验，并停在待安装状态——检查或导入不等于安装同意，也不会修改任何文件。\n检查更新（在线）\n导入离线补丁清单\n组合兼容状态\n兼容声明由已配对 Server 的受控地址提供并验签。单项不兼容只停该能力；核心不兼容停止新的本地任务， 历史与未确认执行记录完整保留，未知任务不会当作未执行。功能开关不替代权限：Server 授权与本地策略仍决定每个请求。\n刷新兼容声明\n级别：组合兼容\n候选组合：Desktop 0.2.0 · Runtime 3.12.10 · Server 591f80c-runtime-compat-20261025\n当前组合：Desktop 0.2.0 · Runtime 3.12.10 · Server 591f80c-runtime-compat-20261025\n未发布兼容声明，仅保留已支持的旧协议 1 行为。\n旧协议 1 兼容。权限仍由 Server 与本地策略决定。",
+  "credentialCleanup": {
+    "removed": 6,
+    "failures": []
+  },
+  "finishedAt": "2026-11-09T08:34:15.040Z",
+  "workFixture": "C:\\Users\\Neo\\AppData\\Local\\Temp\\ideer118-files-7YhlPu"
+}

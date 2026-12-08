@@ -1,0 +1,27 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "commands.json": "6decfb38a1a8e95bcf2fe77858caaa3ed76ded401027d0935fdc5f0d00f30e24",
+    "dependency-boundary.json": "d3cee6a6db713d858ea46d0abbc5eac130f30477b2f61355b128061eb9da7f83",
+    "dependency-graph.txt": "04a477779d1a002ddc934817cc3f3ab6cc1472108588bae07b1ca7e07d72ea84",
+    "desktop-checks.txt": "0e10c58c3a74b38323c9a1acbdbe08355a0688e64f8ced506f203344ca4d6794",
+    "desktop-smoke.txt": "653884f0b58bc55aa077f3514046872fbf3da90f10f67c4ba58a8ae8eb48124e",
+    "desktop-startup.png": "71fcbd708bb2a1de3cb435b5a8cd0e079cfccacceeb2e07dfd8800328c80bb96",
+    "environment.json": "a0c0e97d92aae7ec35321941ebe4db903745a6b408157ff9361bc5d16c5facb1",
+    "prerequisite.json": "a5430508297c989962efd69e92b09b7cff34dc8a58fb62d53a240b29a5de2377",
+    "python-environment.json": "6aafefc63579321f79efbde38636aeed8210fa0bc3107c60cc05634386236378",
+    "runtime-lifecycle.json": "cf6feb953b9f247ef5ea2b7c7b99d3ec02c4a4c6cb5bdaceb38c2ac2b9008cfe",
+    "runtime-source.txt": "c6f68dbc3fa3ef0f6f83605d5813c40f475704f46c3e06e176edaa6931930401",
+    "runtime-static.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "runtime-tests.txt": "207d73e48f43e7b1069e07691ac892eb7d035efd660af09faf82f2194347ee35",
+    "runtime-tests.xml": "52bc9b3856ae198141ad27a7e31cf6879ce1babafa4f8a5ed87bdaacba6fbca5",
+    "signed-mcp.json": "04e2fcf34cda2033921ad3b8a17481c693e5d88206edeccca05656260532e869",
+    "signed-mcp.txt": "366e7c0967b068a99c2194e0aaa025a2a2ec432f992dda2ca020a6821bc4b982",
+    "signed-mcp.xml": "f47bb32f638c8dc992941b49c1fa977d8589f4d55052a67aa027101e105b28f5",
+    "test_signed_mcp.py": "c060975f94181ab1e1d882412acdd28b714b49e09389fe08aa6207c4203a096a",
+    "wheel-build.txt": "e17cdbf93e4588c2de9c6b48f6e8cb713bacd72e71e390c3d861266adf3518eb",
+    "wheel-install.txt": "04db22c2ada21d80d2a19b244ef50edcdebefa0a05bd54d7ba49f80a12c5dc1b",
+    "wheel-smoke.py": "71f1480c4afeea52dd3263a70b9d8a527849173eb3cfce00bf5734fc42fd5f36",
+    "wheel-smoke.txt": "33ca53ed01c60844049d93146c2d304d64fc0c73f9dff7914265c6f7cc45d1f2"
+  }
+}

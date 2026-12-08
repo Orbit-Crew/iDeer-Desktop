@@ -1,0 +1,583 @@
+{
+  "startedAt": "2026-11-09T08:35:05.093Z",
+  "status": "incomplete",
+  "host": {
+    "platform": "win32",
+    "architecture": "x64",
+    "release": "10.0.26300",
+    "version": "Windows 11 Pro",
+    "driverNode": "v22.14.0"
+  },
+  "desktopCandidate": "b64e51d4a7f20740337dcbf7ac6c00544282b379",
+  "serverCandidate": "f4bca92e7f467714d7eb5cf365cbbabc6584a6f3",
+  "serverSourceSHA256": "3e8a3923ba727770b9cdcc98bf5f26bd38b95edf1ce283d2dee24bf52a1c5745",
+  "serverCandidateMeaning": "base commit; actual tested Python tree bound by serverSourceSHA256",
+  "installerSHA256": "326d2f7ed2be260a814c0b8d60c9b172e8e2a189c4c971a0b995137bae84f53d",
+  "appASARSHA256": "11fc8b42206864dc86aaadc047f04ffc875578264513e58a25ca73ba8f4bc873",
+  "driverSHA256": "8b3e273a8aafaf934a571459947f9b7b17c9346adf02df5e9c9260cd9c1925fc",
+  "fixtureSHA256": "3bdeeda53792d8b73a9cb3c41c0a4f23eacbce7e7ce189fc52fef0e4d47578ac",
+  "packageLockSHA256": "53dcfba8c7bd66ff3b6f7ccf475e7caa1e8de0d7fcdc276e573b425ab4b8acab",
+  "runtimeLockSHA256": "ffc418bdea215c38b7df31bb95aee3746f6ea516261cf4a816c690f9d784dd85",
+  "launches": [
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "B",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    },
+    {
+      "identity": "A",
+      "packaged": true,
+      "version": "0.2.0",
+      "electron": "22.3.27",
+      "node": "16.17.1",
+      "preferences": {
+        "allowRunningInsecureContent": false,
+        "contextIsolation": true,
+        "disablePopups": false,
+        "enableBlinkFeatures": "",
+        "enableWebSQL": true,
+        "experimentalFeatures": false,
+        "javascript": true,
+        "nodeIntegration": false,
+        "nodeIntegrationInSubFrames": false,
+        "sandbox": true,
+        "webSecurity": true,
+        "webviewTag": true
+      }
+    }
+  ],
+  "expected": {
+    "originalSHA256": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+    "changedSHA256": "891bfdae0d733cd67e967350cfab6552fcda90ac5e6be8ce4f78deb312213efe"
+  },
+  "authentication": "real registration/login/pairing APIs",
+  "picker": "Only native picker/confirmation callbacks supply synthetic input; real IPC, Runtime, HTTP and authorization.",
+  "scenarios": {
+    "T112-01": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "identity-only-import-through-installed-ui",
+          "status": "passed",
+          "row": {
+            "id": "c43d08aae2de450cf0a7e5dcb90560fc9dca5381ddaf25387b9fe725d555714a",
+            "kbId": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revisionId": "bc81f506-7d94-488b-b74e-8738d093dd7f",
+            "revisionNo": 1,
+            "manifestHash": "dc85c66e9d25b5470b7d203dabf8711de7e42f61e0f28df3411bb6154bfff490",
+            "documentCount": 1,
+            "status": "registered",
+            "errorCode": "",
+            "createdAt": "2026-11-09 08:35:10",
+            "projectId": "",
+            "supersededBy": "",
+            "source": null,
+            "documents": [
+              {
+                "filename": "guide.md",
+                "sha256": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+                "bytes": 46,
+                "mime": "text/markdown"
+              }
+            ],
+            "index": {
+              "state": "ready",
+              "documents": 1,
+              "indexedDocuments": 1,
+              "servableDocuments": 1,
+              "driftedDocuments": 0,
+              "builtAt": "2026-11-09T08:35:11Z",
+              "error": ""
+            }
+          },
+          "revision": {
+            "id": "bc81f506-7d94-488b-b74e-8738d093dd7f",
+            "resource_id": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revision_no": 1,
+            "status": "draft",
+            "manifest_hash": "dc85c66e9d25b5470b7d203dabf8711de7e42f61e0f28df3411bb6154bfff490",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:35:14.127928",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "e75fdfe8-210b-5721-96dd-99f1e71c981b",
+                "content_hash": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+                "filename": "guide.md",
+                "size_bytes": 46,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "1e5de69f-2aaf-4861-8296-139be708c36e"
+                }
+              }
+            ]
+          },
+          "request": {
+            "method": "POST",
+            "path": "/api/resources/db8bf179-e8f1-45b1-87e1-a4c9922dfcc5/knowledge-revisions/local-imports",
+            "bodyKeys": [
+              "device_id",
+              "documents"
+            ],
+            "bytes": 226,
+            "requestSHA256": "f65088107095058eac14c8ec9c3d5bcd5e3e253553ae323e2255b0781dcea48c",
+            "containsOriginalMarker": false,
+            "documents": [
+              {
+                "filename": "guide.md",
+                "content_hash": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+                "size_bytes": 46,
+                "mime_type": "text/markdown"
+              }
+            ],
+            "deviceId": "1e5de69f-2aaf-4861-8296-139be708c36e",
+            "status": 201
+          },
+          "confirmation": {
+            "title": "确认本地知识导入",
+            "message": "在设备侧解析所选文件，并在平台登记你的私有知识库新版本？",
+            "detail": "设备侧将真实解析 PDF/DOCX/XLSX/CSV 与文本文件，并在本机记录解析结果（解析器与版本、页/表定位）；平台仅登记文件名、大小、类型与 SHA-256 指纹清单，原文件与解析结果不会自动上传。本机不解析的格式（如 .doc/.xls/.ppt）会如实标记，可在导入后通过「发布此版本到服务端」显式上传原件交平台解析。每次导入生成一个新的不可变版本，不覆盖已登记版本。",
+            "buttons": [
+              "取消",
+              "确认导入"
+            ]
+          },
+          "owner": "83cfd3b0-1e3f-4c63-8852-fecbbab53263",
+          "visibility": "private"
+        }
+      ]
+    },
+    "T112-02": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "unconfirmed-workspace",
+          "status": "passed",
+          "error": "Error: Error invoking remote method 'desktop:knowledge:import': Error: KNOWLEDGE_IMPORT_WORKSPACE_UNAVAILABLE",
+          "posts": 0
+        },
+        {
+          "name": "protected",
+          "status": "passed",
+          "row": {
+            "id": "2cbc83c8a5a707fe53a36c1cfe857031a70b51e30273d218f98808277efa51bc",
+            "kbId": "8c02b8fd-50fc-4479-800a-525fc44da811",
+            "revisionId": "",
+            "revisionNo": 0,
+            "manifestHash": "",
+            "documentCount": 0,
+            "status": "failed",
+            "errorCode": "KNOWLEDGE_IMPORT_PROTECTED_PATH",
+            "createdAt": "2026-11-09 08:35:13",
+            "projectId": "",
+            "supersededBy": "",
+            "source": null,
+            "documents": [],
+            "index": null
+          },
+          "registrationPostsAdded": 0,
+          "serverRevisionCount": 0
+        },
+        {
+          "name": "unsupported",
+          "status": "passed",
+          "row": {
+            "id": "192235ee9cf626ced8e169dd400cdcf5b072866a7d17180abfb6e32dc29d9d66",
+            "kbId": "a572b05c-bfcd-4781-8692-a5e740c023a1",
+            "revisionId": "",
+            "revisionNo": 0,
+            "manifestHash": "",
+            "documentCount": 0,
+            "status": "failed",
+            "errorCode": "KNOWLEDGE_IMPORT_UNSUPPORTED_TYPE",
+            "createdAt": "2026-11-09 08:35:14",
+            "projectId": "",
+            "supersededBy": "",
+            "source": null,
+            "documents": [],
+            "index": null
+          },
+          "registrationPostsAdded": 0,
+          "serverRevisionCount": 0
+        },
+        {
+          "name": "outside",
+          "status": "passed",
+          "row": {
+            "id": "220fc960526b9c23041e534764cc9d2ed4da1d35b2e4cb2dd79b4811947cccf7",
+            "kbId": "a21ef0d5-3e75-47b1-a59c-624264b49e76",
+            "revisionId": "",
+            "revisionNo": 0,
+            "manifestHash": "",
+            "documentCount": 0,
+            "status": "failed",
+            "errorCode": "KNOWLEDGE_IMPORT_OUTSIDE_ALLOWED_ROOTS",
+            "createdAt": "2026-11-09 08:35:16",
+            "projectId": "",
+            "supersededBy": "",
+            "source": null,
+            "documents": [],
+            "index": null
+          },
+          "registrationPostsAdded": 0,
+          "serverRevisionCount": 0
+        },
+        {
+          "name": "junction",
+          "status": "passed",
+          "row": {
+            "id": "c5d4792fbf06a4ccf6ef888a85be4be01810e0887d8e3337dedfdd3ac31c4e44",
+            "kbId": "b1fa2ca6-3a58-4b83-af5e-8c1eccfa21a8",
+            "revisionId": "",
+            "revisionNo": 0,
+            "manifestHash": "",
+            "documentCount": 0,
+            "status": "failed",
+            "errorCode": "KNOWLEDGE_IMPORT_OUTSIDE_ALLOWED_ROOTS",
+            "createdAt": "2026-11-09 08:35:18",
+            "projectId": "",
+            "supersededBy": "",
+            "source": null,
+            "documents": [],
+            "index": null
+          },
+          "registrationPostsAdded": 0,
+          "serverRevisionCount": 0
+        },
+        {
+          "name": "other-account-server-refusal",
+          "status": "passed",
+          "httpStatus": 404
+        }
+      ]
+    },
+    "T112-03": {
+      "status": "incomplete",
+      "cases": [
+        {
+          "name": "immutable-R1-and-R2",
+          "status": "passed",
+          "first": {
+            "id": "bc81f506-7d94-488b-b74e-8738d093dd7f",
+            "resource_id": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revision_no": 1,
+            "status": "draft",
+            "manifest_hash": "dc85c66e9d25b5470b7d203dabf8711de7e42f61e0f28df3411bb6154bfff490",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:35:14.127928",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "e75fdfe8-210b-5721-96dd-99f1e71c981b",
+                "content_hash": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+                "filename": "guide.md",
+                "size_bytes": 46,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "1e5de69f-2aaf-4861-8296-139be708c36e"
+                }
+              }
+            ]
+          },
+          "second": {
+            "id": "72eee143-aee5-4c5f-b26d-b916fc9cb3de",
+            "resource_id": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revision_no": 2,
+            "status": "draft",
+            "manifest_hash": "69bb193b84d8952f94517300959921feffec972759b4413f4932d28f0e7f5d14",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:35:23.735343",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "f83d0629-381d-5db6-9869-af5a28a20c26",
+                "content_hash": "891bfdae0d733cd67e967350cfab6552fcda90ac5e6be8ce4f78deb312213efe",
+                "filename": "guide.md",
+                "size_bytes": 48,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "1e5de69f-2aaf-4861-8296-139be708c36e"
+                }
+              }
+            ]
+          },
+          "actualFileSHA256": "891bfdae0d733cd67e967350cfab6552fcda90ac5e6be8ce4f78deb312213efe"
+        },
+        {
+          "name": "draft-local-import-prepare-refusal",
+          "status": "unexecuted",
+          "expectedStatus": 409,
+          "actualStatus": 503,
+          "body": {
+            "success": false,
+            "data": null,
+            "error": {
+              "code": "INTERNAL_ERROR",
+              "message": "No knowledge provider is configured"
+            },
+            "detail": "No knowledge provider is configured"
+          },
+          "dependency": "A real configured knowledge provider is required before the facade reaches local-import validation. This response is not counted as the expected 409."
+        },
+        {
+          "name": "draft-local-import-publish-refusal",
+          "status": "unexecuted",
+          "expectedStatus": 409,
+          "actualStatus": 503,
+          "body": {
+            "success": false,
+            "data": null,
+            "error": {
+              "code": "INTERNAL_ERROR",
+              "message": "No knowledge provider is configured"
+            },
+            "detail": "No knowledge provider is configured"
+          },
+          "dependency": "A real configured knowledge provider is required before the facade reaches local-import validation. This response is not counted as the expected 409."
+        }
+      ]
+    },
+    "T112-04": {
+      "status": "passed",
+      "cases": [
+        {
+          "name": "installed-owner-restart",
+          "status": "passed",
+          "revisions": [
+            {
+              "id": "594341703d1d47cd7fe9a196c9eaa4864a7846760a640158f679a3aeeef80c84",
+              "kbId": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+              "revisionId": "72eee143-aee5-4c5f-b26d-b916fc9cb3de",
+              "revisionNo": 2,
+              "manifestHash": "69bb193b84d8952f94517300959921feffec972759b4413f4932d28f0e7f5d14",
+              "documentCount": 1,
+              "status": "registered",
+              "errorCode": "",
+              "createdAt": "2026-11-09 08:35:20",
+              "projectId": "",
+              "supersededBy": "",
+              "source": null,
+              "documents": [
+                {
+                  "filename": "guide.md",
+                  "sha256": "891bfdae0d733cd67e967350cfab6552fcda90ac5e6be8ce4f78deb312213efe",
+                  "bytes": 48,
+                  "mime": "text/markdown"
+                }
+              ],
+              "index": {
+                "state": "ready",
+                "documents": 1,
+                "indexedDocuments": 1,
+                "servableDocuments": 1,
+                "driftedDocuments": 0,
+                "builtAt": "2026-11-09T08:35:20Z",
+                "error": ""
+              }
+            },
+            {
+              "id": "c43d08aae2de450cf0a7e5dcb90560fc9dca5381ddaf25387b9fe725d555714a",
+              "kbId": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+              "revisionId": "bc81f506-7d94-488b-b74e-8738d093dd7f",
+              "revisionNo": 1,
+              "manifestHash": "dc85c66e9d25b5470b7d203dabf8711de7e42f61e0f28df3411bb6154bfff490",
+              "documentCount": 1,
+              "status": "registered",
+              "errorCode": "",
+              "createdAt": "2026-11-09 08:35:10",
+              "projectId": "",
+              "supersededBy": "",
+              "historical": true,
+              "source": null,
+              "documents": [
+                {
+                  "filename": "guide.md",
+                  "sha256": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+                  "bytes": 46,
+                  "mime": "text/markdown"
+                }
+              ],
+              "index": {
+                "state": "ready",
+                "documents": 1,
+                "indexedDocuments": 1,
+                "servableDocuments": 1,
+                "driftedDocuments": 0,
+                "builtAt": "2026-11-09T08:35:11Z",
+                "error": ""
+              }
+            }
+          ]
+        },
+        {
+          "name": "account-and-device-isolation",
+          "status": "passed",
+          "rowsBefore": 0,
+          "hiddenListStatus": 404,
+          "refusal": {
+            "id": "ae84ec678091dd7a38f5a885111c6b300a407aa088bcc7af9466cec62c316756",
+            "kbId": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revisionId": "",
+            "revisionNo": 0,
+            "manifestHash": "",
+            "documentCount": 0,
+            "status": "failed",
+            "errorCode": "CHAT_NOT_FOUND",
+            "createdAt": "2026-11-09 08:35:33",
+            "projectId": "",
+            "supersededBy": "",
+            "source": null,
+            "documents": [],
+            "index": null
+          },
+          "deviceA": "1e5de69f-2aaf-4861-8296-139be708c36e",
+          "deviceB": "d6ddbccf-b8fe-4119-bda1-458a071dbf6d"
+        },
+        {
+          "name": "workspace-generation-drift",
+          "status": "passed",
+          "error": "Error: Error invoking remote method 'desktop:knowledge:import': Error: KNOWLEDGE_IMPORT_WORKSPACE_UNAVAILABLE",
+          "registrationPostsAdded": 0,
+          "R1": {
+            "id": "bc81f506-7d94-488b-b74e-8738d093dd7f",
+            "resource_id": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revision_no": 1,
+            "status": "draft",
+            "manifest_hash": "dc85c66e9d25b5470b7d203dabf8711de7e42f61e0f28df3411bb6154bfff490",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:35:14.127928",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "e75fdfe8-210b-5721-96dd-99f1e71c981b",
+                "content_hash": "6e0bd61b9cd6263ad7469c354a661519e3ff83a120a4e571c39e4cd75245dc24",
+                "filename": "guide.md",
+                "size_bytes": 46,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "1e5de69f-2aaf-4861-8296-139be708c36e"
+                }
+              }
+            ]
+          },
+          "R2": {
+            "id": "72eee143-aee5-4c5f-b26d-b916fc9cb3de",
+            "resource_id": "db8bf179-e8f1-45b1-87e1-a4c9922dfcc5",
+            "revision_no": 2,
+            "status": "draft",
+            "manifest_hash": "69bb193b84d8952f94517300959921feffec972759b4413f4932d28f0e7f5d14",
+            "document_count": 1,
+            "failure_code": null,
+            "failure_message": null,
+            "integrity_status": null,
+            "integrity_checked_at": null,
+            "created_at": "2026-11-09T08:35:23.735343",
+            "published_at": null,
+            "publish_execution_token": null,
+            "documents": [
+              {
+                "document_id": "f83d0629-381d-5db6-9869-af5a28a20c26",
+                "content_hash": "891bfdae0d733cd67e967350cfab6552fcda90ac5e6be8ce4f78deb312213efe",
+                "filename": "guide.md",
+                "size_bytes": 48,
+                "mime_type": "text/markdown",
+                "metadata": {
+                  "origin": "local_import",
+                  "device_id": "1e5de69f-2aaf-4861-8296-139be708c36e"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "credentialCleanup": {
+    "removed": 6,
+    "failures": []
+  },
+  "finishedAt": "2026-11-09T08:35:42.168Z",
+  "workFixture": "C:\\Users\\Neo\\AppData\\Local\\Temp\\ideer112-files-0VIn0e"
+}

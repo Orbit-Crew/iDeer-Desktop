@@ -1,0 +1,8 @@
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m106 passed[39m[22m[90m (107)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m843 passed[39m[22m[90m (844)[39m
+[2m   Start at [22m 15:02:22
+[2m   Duration [22m 112.94s[2m (transform 9.98s, setup 1.47s, collect 349.50s, tests 553.10s, environment 48.40s, prepare 24.79s)[22m
+
+vitest exit=1

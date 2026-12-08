@@ -1,0 +1,50 @@
+{
+  "result": "passed",
+  "interpreter": "/usr/bin/python3.12",
+  "target": "<repo>/.cache/Linux wheel with spaces",
+  "imports": {
+    "core_file": "<repo>/.cache/Linux wheel with spaces/core/__init__.py",
+    "sys_path": [
+      "<repo>/.cache/Linux wheel with spaces",
+      "/usr/lib/python312.zip",
+      "/usr/lib/python3.12",
+      "/usr/lib/python3.12/lib-dynload",
+      "/usr/local/lib/python3.12/dist-packages",
+      "/usr/lib/python3/dist-packages"
+    ],
+    "dependencies": {
+      "cryptography": "<repo>/.cache/Linux wheel with spaces/cryptography/__init__.py",
+      "websockets": "<repo>/.cache/Linux wheel with spaces/websockets/__init__.py",
+      "_cffi_backend": "<repo>/.cache/Linux wheel with spaces/_cffi_backend.cpython-312-x86_64-linux-gnu.so"
+    },
+    "version": "0.1.0"
+  },
+  "lifecycle": [
+    {
+      "iteration": 0,
+      "status": {
+        "v": 1,
+        "connection": "not-configured",
+        "tasks": []
+      },
+      "unknown_control_executed": false,
+      "exit_code": 0
+    },
+    {
+      "iteration": 1,
+      "status": {
+        "v": 1,
+        "connection": "not-configured",
+        "tasks": []
+      },
+      "unknown_control_executed": false,
+      "exit_code": 0
+    }
+  ],
+  "eof_exit": 0,
+  "configured_without_os_backend": {
+    "connection": "error",
+    "exit_code": 1
+  },
+  "timeout_seconds": 5
+}

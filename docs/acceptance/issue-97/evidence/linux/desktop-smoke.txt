@@ -1,0 +1,33 @@
+
+> ideer-desktop@0.1.0 test:desktop
+> node scripts/desktop-smoke.cjs
+
+{
+  "result": "passed",
+  "platform": "linux",
+  "elapsedMs": 2847,
+  "runtime": {
+    "electron": "22.3.27",
+    "node": "16.17.1",
+    "data": "/tmp/ideer-desktop-smoke-pTGujq/iDeer Desktop",
+    "sessionData": "/tmp/ideer-desktop-smoke-pTGujq/iDeer Desktop/Session",
+    "software": true,
+    "sandbox": true,
+    "isolation": true,
+    "nodeIntegration": false,
+    "webview": false,
+    "cloneWorks": true,
+    "decoded": "你"
+  },
+  "checks": [
+    "unconnected-ui",
+    "session-directory",
+    "sandbox",
+    "ipc-rejection",
+    "navigation-popup-csp",
+    "sidebar",
+    "resize",
+    "ui-quit",
+    "native-close"
+  ]
+}

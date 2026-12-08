@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-10-18T05:39:30.705226+00:00",
+  "command": [
+    "gh",
+    "issue",
+    "view",
+    "96",
+    "--repo",
+    "Orbit-Crew/iDeer",
+    "--json",
+    "number,state,closedAt,url"
+  ],
+  "exitCode": 0,
+  "result": {
+    "closedAt": "2026-10-17T12:27:43Z",
+    "number": 96,
+    "state": "CLOSED",
+    "url": "https://github.com/Orbit-Crew/iDeer/issues/96"
+  }
+}

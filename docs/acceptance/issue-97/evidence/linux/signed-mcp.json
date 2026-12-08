@@ -1,0 +1,219 @@
+{
+  "outcomes": [
+    {
+      "task_id": "echo-97-linux",
+      "signature": "verified",
+      "payload_hash": "74410466d43c9fb9659376b73b394e040cfac6ced57de0ef8e9b31ab8459b5d1",
+      "payload": {
+        "result": "T97-linux-echo-marker",
+        "receipt": {
+          "run_id": "run-97-linux",
+          "task_id": "echo-97-linux",
+          "capability": "echo",
+          "policy_decision": "allow",
+          "status": "completed",
+          "payload_hash": "9d45b26891ca742ee261b25431e6b51a8d1bd935df43f09b292d368a7ad1895c",
+          "request_hash": "9d45b26891ca742ee261b25431e6b51a8d1bd935df43f09b292d368a7ad1895c",
+          "result_hash": "9d45b26891ca742ee261b25431e6b51a8d1bd935df43f09b292d368a7ad1895c",
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": ""
+    },
+    {
+      "task_id": "mcp-97-linux",
+      "signature": "verified",
+      "payload_hash": "fe1cd10165b23ff3ec8a05d6e9a3aefb5e197c77ccce6ee35eda598fdb8ec08f",
+      "payload": {
+        "result": {
+          "status": "completed",
+          "content": [
+            {
+              "type": "text",
+              "text": "T97-linux-mcp-marker"
+            }
+          ],
+          "is_error": false,
+          "structured_content": null
+        },
+        "receipt": {
+          "run_id": "run-97-linux",
+          "task_id": "mcp-97-linux",
+          "capability": "local.mcp.fixture.echo",
+          "policy_decision": "allow",
+          "status": "completed",
+          "payload_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "request_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "result_hash": "8786505cf82131b1f0bc8f47c71b9f115b1e1bfde43aadd02046d32380d74a8d",
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": "T97-linux-mcp-marker\n"
+    },
+    {
+      "task_id": "bad-97-linux",
+      "signature": "verified",
+      "payload_hash": "12a37766188b2a025307613bdc5f12a0dc5b9786626d932e123869798155826a",
+      "payload": {
+        "error_code": "SIGNATURE_INVALID",
+        "message": "SIGNATURE_INVALID",
+        "receipt": {
+          "run_id": "",
+          "task_id": "bad-97-linux",
+          "capability": "",
+          "policy_decision": "deny",
+          "status": "denied",
+          "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "request_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "result_hash": null,
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": "T97-linux-mcp-marker\n"
+    },
+    {
+      "task_id": "expired-97-linux",
+      "signature": "verified",
+      "payload_hash": "99bcc261145775ce3036586f53781e469425b7313131f0771a38d8ec7ec417d6",
+      "payload": {
+        "error_code": "MESSAGE_EXPIRED",
+        "message": "MESSAGE_EXPIRED",
+        "receipt": {
+          "run_id": "",
+          "task_id": "expired-97-linux",
+          "capability": "",
+          "policy_decision": "deny",
+          "status": "denied",
+          "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "request_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "result_hash": null,
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": "T97-linux-mcp-marker\n"
+    },
+    {
+      "task_id": "mcp-97-linux",
+      "signature": "verified",
+      "payload_hash": "fad1f1726b8caa5f8ea53c65fefb6e1d7d9956ead25a531891baaa24a50ac5b8",
+      "payload": {
+        "error_code": "TASK_REPLAYED",
+        "message": "task already admitted",
+        "receipt": {
+          "run_id": "run-97-linux",
+          "task_id": "mcp-97-linux",
+          "capability": "local.mcp.fixture.echo",
+          "policy_decision": "allow",
+          "status": "denied",
+          "payload_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "request_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "result_hash": null,
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": "T97-linux-mcp-marker\n"
+    },
+    {
+      "task_id": "deny-97-linux",
+      "signature": "verified",
+      "payload_hash": "43be33fd1d1bc8fcb3aa638eade398ea291eddf9713a93637813372f11480187",
+      "payload": {
+        "error_code": "LOCAL_POLICY_DENIED",
+        "message": "deny",
+        "receipt": {
+          "run_id": "run-97-linux",
+          "task_id": "deny-97-linux",
+          "capability": "local.mcp.fixture.echo",
+          "policy_decision": "deny",
+          "status": "denied",
+          "payload_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "request_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "result_hash": null,
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": "T97-linux-mcp-marker\n"
+    },
+    {
+      "task_id": "mcp-97-linux",
+      "signature": "verified",
+      "payload_hash": "fad1f1726b8caa5f8ea53c65fefb6e1d7d9956ead25a531891baaa24a50ac5b8",
+      "payload": {
+        "error_code": "TASK_REPLAYED",
+        "message": "task already admitted",
+        "receipt": {
+          "run_id": "run-97-linux",
+          "task_id": "mcp-97-linux",
+          "capability": "local.mcp.fixture.echo",
+          "policy_decision": "allow",
+          "status": "denied",
+          "payload_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "request_hash": "78b82456fdbd6aced0488db6e6ead6ae18bf469f9a5f9d34af0ac20af742f052",
+          "result_hash": null,
+          "policy_version": "1",
+          "consent_decision": null,
+          "stdout_hash": null,
+          "stderr_hash": null,
+          "artifact_refs": [],
+          "runtime_version": null,
+          "exit_code": null,
+          "started_at": null,
+          "finished_at": null
+        }
+      },
+      "ledger": "T97-linux-mcp-marker\n"
+    }
+  ],
+  "ledger": "T97-linux-mcp-marker\n",
+  "mcp_execution_count": 1,
+  "restart": "new client and supervisor, same SQLite database",
+  "scope": "controlled protocol peer, in-process Runtime, real MCP subprocess; no OS credential backend"
+}

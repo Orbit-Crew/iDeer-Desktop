@@ -1,0 +1,29 @@
+{
+  "executedAt": "2026-10-18T05:37:07.395081+00:00",
+  "executor": "Codex automated execution; no human confirmation claimed",
+  "desktopCandidate": "2fbfa8528a3f77b11cbf68b8e3f338ec08c1db94",
+  "remoteDevelop": "2fbfa8528a3f77b11cbf68b8e3f338ec08c1db94",
+  "serverProtocolSource": "ccb251e07e5f5934b851e4c3df00224718f28123",
+  "osRelease": "PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.1 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+  "kernel": "5.15.167.4-microsoft-standard-WSL2",
+  "architecture": "x86_64",
+  "node": "v22.23.2",
+  "npm": "10.9.8",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "display": "Xvfb; Electron 22.3.27 / Node 16.17.1; software rendering",
+  "pythonIsolation": "-I, installed package in .venv; no Runtime source or Server backend on import path",
+  "runtimeConfig": "Generated test profiles only; controlled loopback peer and ephemeral in-memory identities; no production credentials",
+  "linuxInstaller": null,
+  "linuxInstallerReason": "Candidate ships Windows python.exe/Credential Manager; no supported Linux Runtime installer",
+  "hashes": {
+    "package-lock.json": "1aaf12b960ebb685d358cae926b64fe829a1bf1b917bac5d17109a761d9fb8f6",
+    "local-runtime/pyproject.toml": "27fad9c0946952a5e66836742d476916e6f7cb736286b69167f548e611ef7eaa",
+    "local-runtime/distribution.lock.json": "3d58cea530908d45bd170586470a1572cfb2ae74e94a153b318c2e5f84288137",
+    "resources/provenance/runtime-source.json": "68e9934caf094ae992fbbcaf3a887dc9400261f5fa65e05f1c4a0236cd929d7e",
+    "out/main/index.js": "631d6e1ad38b7859942cb3fff9ffe6ffcb1f1d535fd7dc77d9484556c3d6fbde",
+    "out/preload/index.js": "46bee540f63399b54bf9621d2470dbe1ef8ca38a2c82f6a4a5df24c3858640b7",
+    "artifacts/issue-97/linux/wheels/ideer_local_runtime-0.1.0-py3-none-any.whl": "71f841502d9a3b7dca7b878c884e2b58ad4a58370188e6dcb008f8825f62370f",
+    "node_modules/electron/dist/electron": "361acca89a56d047ced1023774038832381f2d362a5327b12210891e34641321",
+    "/usr/bin/python3.12": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f"
+  }
+}

@@ -1,0 +1,6 @@
+eprecationWarning: ConnectionClosed.code is deprecated; use Protocol.close_code or ConnectionClosed.rcvd.code
+    warnings.warn(  # deprecated in 13.1
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1192 passed, 10 skipped, 2 warnings in 706.82s (0:11:46)
+pytest exit=0

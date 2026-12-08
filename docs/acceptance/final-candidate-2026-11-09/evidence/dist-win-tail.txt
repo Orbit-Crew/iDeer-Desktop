@@ -1,0 +1,6 @@
+  • default Electron icon is used  reason=application icon is not set
+  • building        target=nsis file=dist\ideer-desktop-0.2.0-windows-x64-setup.exe archs=x64 oneClick=false perMachine=false
+  • building block map  blockMapFile=dist\ideer-desktop-0.2.0-windows-x64-setup.exe.blockmap
+dist exit=0
+-rwxr-xr-x 1 Neo 197121  80114409 Oct 17 19:41 dist/ideer-desktop-0.1.0-windows-x64-setup.exe
+-rwxr-xr-x 1 Neo 197121 102846139 Nov  9 15:17 dist/ideer-desktop-0.2.0-windows-x64-setup.exe
